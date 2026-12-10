@@ -8,13 +8,22 @@ import {
   Volume2,
   VolumeX,
 } from 'lucide-react';
-import type { CheckAnswerResult, GameMode, GameQuestion, TopicId } from '../types.ts';
+import type {
+  CheckAnswerResult,
+  GameMode,
+  GameQuestion,
+  RoundCount,
+  TopicId,
+} from '../types.ts';
 import { fetchRound, submitAnswer } from '../utils/gameEngine.ts';
 import { playChime, speakEnglish } from '../utils/sound.ts';
+import { FlashcardStage } from './FlashcardStage.tsx';
+import { MemoryGameStage } from './MemoryGameStage.tsx';
 
 interface GameStageProps {
   topic: TopicId;
   mode: GameMode;
+  roundCount?: RoundCount;
   muted: boolean;
   onToggleMute: () => void;
   onExit: () => void;
@@ -22,23 +31,35 @@ interface GameStageProps {
 }
 
 const TOPIC_NAMES: Record<TopicId, string> = {
-  all: 'All Topics',
+  all: 'All Daily Topics',
+  home: 'Home & Things',
+  family: 'Family & People',
+  school: 'School & Study',
+  actions: 'Daily Actions',
+  body: 'Body & Health',
+  food: 'Food & Kitchen',
   animals: 'Animals',
-  fruits: 'Fruits & Food',
-  colors: 'Colors & Shapes',
-  nature: 'Nature & Sky',
+  nature: 'Nature & Time',
+  clothes: 'Clothes & Wear',
+  places: 'Places & Travel',
 };
 
 const MODE_NAMES: Record<GameMode, string> = {
   match: 'Word Match',
   missing: 'Missing Letter',
   scramble: 'Word Scramble',
+  listen: 'Listen & Pick',
+  sentence: 'Sentence Builder',
+  urdu_en: 'Urdu → English',
+  flash: 'Speed Flashcards',
+  memory: 'Memory Pairs',
   mix: 'Mixed Adventure',
 };
 
-export const GameStage: React.FC<GameStageProps> = ({
+const QuizGameStage: React.FC<GameStageProps> = ({
   topic,
   mode,
+  roundCount = 6,
   muted,
   onToggleMute,
   onExit,
@@ -57,10 +78,7 @@ export const GameStage: React.FC<GameStageProps> = ({
   const [submitting, setSubmitting] = useState(false);
   const [roundDone, setRoundDone] = useState(false);
   const [roundSeed, setRoundSeed] = useState(0);
-
-  // State for Scramble mode: indices from scrambled_letters placed into answer
   const [pickedIndices, setPickedIndices] = useState<number[]>([]);
-  // State for tracking attempts on current question so stars are fair
   const [hadWrongAttempt, setHadWrongAttempt] = useState(false);
 
   useEffect(() => {
@@ -80,7 +98,7 @@ export const GameStage: React.FC<GameStageProps> = ({
       setRoundDone(false);
 
       try {
-        const loaded = await fetchRound(topic, mode, 6);
+        const loaded = await fetchRound(topic, mode, roundCount);
         if (!active) return;
         if (!loaded || loaded.length === 0) {
           throw new Error('No questions returned.');
@@ -94,13 +112,19 @@ export const GameStage: React.FC<GameStageProps> = ({
       }
     };
 
-    loadRound();
+    void loadRound();
     return () => {
       active = false;
     };
-  }, [topic, mode, roundSeed]);
+  }, [topic, mode, roundCount, roundSeed]);
 
   const currentQuestion = questions[currentIndex];
+
+  useEffect(() => {
+    if (currentQuestion && currentQuestion.mode === 'listen' && !feedback?.correct) {
+      speakEnglish(currentQuestion.word, muted);
+    }
+  }, [currentQuestion, feedback?.correct, muted]);
 
   const handleSubmitGuess = async (guess: string) => {
     if (!currentQuestion || submitting || feedback?.correct) return;
@@ -118,8 +142,7 @@ export const GameStage: React.FC<GameStageProps> = ({
       if (result.correct) {
         playChime('correct', muted);
         speakEnglish(currentQuestion.word, muted);
-        const earned = hadWrongAttempt ? 1 : 1;
-        setStars((prev) => prev + earned);
+        setStars((prev) => prev + 1);
         const nextStreak = hadWrongAttempt ? 1 : streak + 1;
         setStreak(nextStreak);
         setBestRoundStreak((prev) => Math.max(prev, nextStreak));
@@ -166,7 +189,7 @@ export const GameStage: React.FC<GameStageProps> = ({
     const letters = currentQuestion.scrambled_letters ?? [];
     if (nextPicked.length === letters.length) {
       const assembled = nextPicked.map((i) => letters[i]).join('');
-      handleSubmitGuess(assembled);
+      void handleSubmitGuess(assembled);
     }
   };
 
@@ -182,10 +205,10 @@ export const GameStage: React.FC<GameStageProps> = ({
       <section className="mx-auto max-w-4xl px-6 py-12">
         <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center">
           <p className="font-display text-2xl font-semibold text-slate-900">
-            Getting your Python word cards ready...
+            Getting your daily-life word cards ready...
           </p>
           <p className="mt-2 text-base text-slate-600">
-            Mixing a fresh round of {TOPIC_NAMES[topic]} words.
+            Picking {roundCount} fresh words from {TOPIC_NAMES[topic]}.
           </p>
         </div>
       </section>
@@ -234,14 +257,15 @@ export const GameStage: React.FC<GameStageProps> = ({
             </h2>
             <p className="mt-2 text-base text-slate-600">
               You earned <span className="font-semibold text-slate-900 tabular-nums">{stars}</span>{' '}
-              out of <span className="font-semibold text-slate-900 tabular-nums">{questions.length}</span>{' '}
+              out of{' '}
+              <span className="font-semibold text-slate-900 tabular-nums">{questions.length}</span>{' '}
               stars in {TOPIC_NAMES[topic]}.
             </p>
           </div>
 
           <div className="mt-8 border-t border-slate-200 pt-8">
             <h3 className="font-display text-lg font-semibold text-slate-900">
-              Words You Practiced
+              Daily Words You Practiced
             </h3>
             <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
               {questions.map((q) => (
@@ -255,7 +279,10 @@ export const GameStage: React.FC<GameStageProps> = ({
                     </span>
                     <div className="min-w-0">
                       <p className="font-display text-lg font-bold tracking-wide text-slate-900">
-                        {q.word}
+                        {q.word}{' '}
+                        <span className="font-sans text-sm font-medium text-slate-500">
+                          · {q.urdu}
+                        </span>
                       </p>
                       <p className="truncate text-sm text-slate-600">{q.clue}</p>
                     </div>
@@ -348,7 +375,7 @@ export const GameStage: React.FC<GameStageProps> = ({
 
       {/* Main Play Card */}
       <div className="mt-6 rounded-2xl border border-slate-200 bg-white p-6 md:p-10">
-        {/* Clue Header */}
+        {/* Clue / Prompt Header */}
         <div className="flex flex-col items-center text-center">
           <div className="flex h-24 w-24 items-center justify-center rounded-2xl bg-sky-50 text-6xl select-none">
             <span role="img" aria-label={currentQuestion.topic}>
@@ -356,29 +383,118 @@ export const GameStage: React.FC<GameStageProps> = ({
             </span>
           </div>
 
-          <p className="mt-6 max-w-xl font-display text-2xl font-semibold leading-snug text-slate-900 md:text-3xl text-balance">
-            {currentQuestion.clue}
-          </p>
-
-          <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
-            <button
-              type="button"
-              onClick={() => speakEnglish(currentQuestion.clue, false)}
-              className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-800 transition-colors hover:border-sky-300 hover:bg-sky-50 whitespace-nowrap shrink-0"
-            >
-              <Volume2 className="h-4 w-4 text-sky-600" />
-              <span>Read Clue Aloud</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => setShowHint((prev) => !prev)}
-              className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-50 whitespace-nowrap shrink-0"
-            >
-              <HelpCircle className="h-4 w-4 text-amber-500" />
-              <span>{showHint ? 'Hide Hint' : 'Need a Hint?'}</span>
-            </button>
-          </div>
+          {currentQuestion.mode === 'listen' ? (
+            <>
+              <p className="mt-6 font-display text-2xl font-semibold text-slate-900 md:text-3xl text-balance">
+                Listen carefully and pick the English word you hear!
+              </p>
+              <p className="mt-2 text-base text-slate-500">
+                Urdu meaning: {currentQuestion.urdu}
+              </p>
+              <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => speakEnglish(currentQuestion.word, false)}
+                  className="inline-flex items-center gap-2 rounded-xl bg-sky-600 px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-sky-700 whitespace-nowrap shrink-0"
+                >
+                  <Volume2 className="h-4 w-4" />
+                  <span>Hear Word Again</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setShowHint((prev) => !prev)}
+                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-50 whitespace-nowrap shrink-0"
+                >
+                  <HelpCircle className="h-4 w-4 text-amber-500" />
+                  <span>{showHint ? 'Hide Hint' : 'Need a Hint?'}</span>
+                </button>
+              </div>
+            </>
+          ) : currentQuestion.mode === 'urdu_en' ? (
+            <>
+              <p className="mt-5 text-xs font-medium text-slate-500">
+                Translate this Urdu word into English
+              </p>
+              <p className="mt-2 font-display text-3xl font-bold text-slate-900 md:text-4xl text-balance">
+                {currentQuestion.urdu}
+              </p>
+              <p className="mt-2 max-w-xl text-sm text-slate-600">
+                {currentQuestion.clue}
+              </p>
+              <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => speakEnglish(currentQuestion.clue, false)}
+                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-800 transition-colors hover:border-sky-300 hover:bg-sky-50 whitespace-nowrap shrink-0"
+                >
+                  <Volume2 className="h-4 w-4 text-sky-600" />
+                  <span>Read Clue Aloud</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setShowHint((prev) => !prev)}
+                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-50 whitespace-nowrap shrink-0"
+                >
+                  <HelpCircle className="h-4 w-4 text-amber-500" />
+                  <span>{showHint ? 'Hide Hint' : 'Need a Hint?'}</span>
+                </button>
+              </div>
+            </>
+          ) : currentQuestion.mode === 'sentence' ? (
+            <>
+              <p className="mt-5 text-xs font-medium text-slate-500">
+                Fill in the missing everyday word · Urdu: {currentQuestion.urdu}
+              </p>
+              <p className="mt-3 max-w-xl font-display text-2xl font-semibold leading-snug text-slate-900 md:text-3xl text-balance">
+                {currentQuestion.blanked_sentence || currentQuestion.clue}
+              </p>
+              <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => speakEnglish(currentQuestion.example, false)}
+                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-800 transition-colors hover:border-sky-300 hover:bg-sky-50 whitespace-nowrap shrink-0"
+                >
+                  <Volume2 className="h-4 w-4 text-sky-600" />
+                  <span>Hear Full Sentence</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setShowHint((prev) => !prev)}
+                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-50 whitespace-nowrap shrink-0"
+                >
+                  <HelpCircle className="h-4 w-4 text-amber-500" />
+                  <span>{showHint ? 'Hide Hint' : 'Need a Hint?'}</span>
+                </button>
+              </div>
+            </>
+          ) : (
+            <>
+              <p className="mt-6 max-w-xl font-display text-2xl font-semibold leading-snug text-slate-900 md:text-3xl text-balance">
+                {currentQuestion.clue}
+              </p>
+              <p className="mt-2 text-sm font-medium text-slate-500">
+                Urdu: {currentQuestion.urdu}
+              </p>
+              <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => speakEnglish(currentQuestion.clue, false)}
+                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-sm font-semibold text-slate-800 transition-colors hover:border-sky-300 hover:bg-sky-50 whitespace-nowrap shrink-0"
+                >
+                  <Volume2 className="h-4 w-4 text-sky-600" />
+                  <span>Read Clue Aloud</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setShowHint((prev) => !prev)}
+                  className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-50 whitespace-nowrap shrink-0"
+                >
+                  <HelpCircle className="h-4 w-4 text-amber-500" />
+                  <span>{showHint ? 'Hide Hint' : 'Need a Hint?'}</span>
+                </button>
+              </div>
+            </>
+          )}
 
           {showHint && (
             <p className="mt-4 rounded-xl bg-amber-50 px-4 py-2.5 text-sm font-medium text-amber-900">
@@ -389,10 +505,19 @@ export const GameStage: React.FC<GameStageProps> = ({
 
         {/* Mode Interaction Zone */}
         <div className="mt-8 border-t border-slate-200 pt-8">
-          {currentQuestion.mode === 'match' && (
+          {(currentQuestion.mode === 'match' ||
+            currentQuestion.mode === 'listen' ||
+            currentQuestion.mode === 'sentence' ||
+            currentQuestion.mode === 'urdu_en') && (
             <div>
               <p className="mb-4 text-center text-sm font-medium text-slate-500">
-                Tap the English word that matches the clue
+                {currentQuestion.mode === 'listen'
+                  ? 'Tap the word you just heard'
+                  : currentQuestion.mode === 'sentence'
+                    ? 'Tap the word that fits the blank'
+                    : currentQuestion.mode === 'urdu_en'
+                      ? 'Tap the matching English word'
+                      : 'Tap the English word that matches the clue'}
               </p>
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {(currentQuestion.choices ?? []).map((choice) => {
@@ -402,7 +527,7 @@ export const GameStage: React.FC<GameStageProps> = ({
                       key={choice}
                       type="button"
                       disabled={Boolean(feedback?.correct) || submitting}
-                      onClick={() => handleSubmitGuess(choice)}
+                      onClick={() => void handleSubmitGuess(choice)}
                       className={`min-h-16 rounded-xl border px-6 py-4 font-display text-2xl font-bold tracking-wider transition-all duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 ${
                         isSolved
                           ? 'border-emerald-500 bg-emerald-50 text-emerald-900'
@@ -449,7 +574,7 @@ export const GameStage: React.FC<GameStageProps> = ({
                     key={letter}
                     type="button"
                     disabled={Boolean(feedback?.correct) || submitting}
-                    onClick={() => handleSubmitGuess(letter)}
+                    onClick={() => void handleSubmitGuess(letter)}
                     className="min-h-14 rounded-xl border border-slate-200 bg-white font-display text-2xl font-bold text-slate-900 transition-all duration-150 hover:border-sky-400 hover:bg-sky-50 active:scale-[0.97]"
                   >
                     {letter}
@@ -465,7 +590,6 @@ export const GameStage: React.FC<GameStageProps> = ({
                 Tap the scrambled letters in order to spell the word
               </p>
 
-              {/* Answer Slots */}
               <div className="flex flex-wrap items-center justify-center gap-2.5">
                 {scrambledLetters.map((_, slotIdx) => {
                   const pickedTileIdx = pickedIndices[slotIdx];
@@ -493,7 +617,6 @@ export const GameStage: React.FC<GameStageProps> = ({
                 })}
               </div>
 
-              {/* Letter Bank */}
               <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
                 {scrambledLetters.map((letter, tileIdx) => {
                   const isUsed = pickedIndices.includes(tileIdx);
@@ -583,4 +706,36 @@ export const GameStage: React.FC<GameStageProps> = ({
       </div>
     </section>
   );
+};
+
+export const GameStage: React.FC<GameStageProps> = (props) => {
+  if (props.mode === 'memory') {
+    return (
+      <MemoryGameStage
+        topic={props.topic}
+        topicLabel={TOPIC_NAMES[props.topic]}
+        pairCount={(props.roundCount ?? 6) >= 10 ? 6 : 4}
+        muted={props.muted}
+        onToggleMute={props.onToggleMute}
+        onExit={props.onExit}
+        onRoundComplete={props.onRoundComplete}
+      />
+    );
+  }
+
+  if (props.mode === 'flash') {
+    return (
+      <FlashcardStage
+        topic={props.topic}
+        topicLabel={TOPIC_NAMES[props.topic]}
+        roundCount={props.roundCount ?? 6}
+        muted={props.muted}
+        onToggleMute={props.onToggleMute}
+        onExit={props.onExit}
+        onRoundComplete={props.onRoundComplete}
+      />
+    );
+  }
+
+  return <QuizGameStage {...props} />;
 };

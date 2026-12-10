@@ -1,0 +1,4502 @@
+[
+  {
+    "word": "CHAIR",
+    "topic": "home",
+    "emoji": "🪑",
+    "urdu": "Kursi",
+    "clue": "A seat with a back that you sit on at a table.",
+    "example": "Please pull up a chair and sit down.",
+    "tip": "Starts with ch."
+  },
+  {
+    "word": "TABLE",
+    "topic": "home",
+    "emoji": "🪵",
+    "urdu": "Mez",
+    "clue": "A flat-topped piece of furniture where we eat or study.",
+    "example": "Put your book on the wooden table.",
+    "tip": "Ends with ble."
+  },
+  {
+    "word": "BED",
+    "topic": "home",
+    "emoji": "🛏️",
+    "urdu": "Bistar",
+    "clue": "A soft place where you lie down and sleep at night.",
+    "example": "I make my bed every morning.",
+    "tip": "Rhymes with red."
+  },
+  {
+    "word": "DOOR",
+    "topic": "home",
+    "emoji": "🚪",
+    "urdu": "Darwaza",
+    "clue": "You open and close this to walk into a room.",
+    "example": "Please knock before you open the door.",
+    "tip": "Has two o letters."
+  },
+  {
+    "word": "WINDOW",
+    "topic": "home",
+    "emoji": "🪟",
+    "urdu": "Khidki",
+    "clue": "A glass opening in a wall that lets sunlight inside.",
+    "example": "Look out the window at the blue sky.",
+    "tip": "Win + dow."
+  },
+  {
+    "word": "KEY",
+    "topic": "home",
+    "emoji": "🔑",
+    "urdu": "Chabi",
+    "clue": "A small metal tool used to lock or unlock a door.",
+    "example": "Dad keeps the house key in his pocket.",
+    "tip": "Sounds like K + ee."
+  },
+  {
+    "word": "LAMP",
+    "topic": "home",
+    "emoji": "💡",
+    "urdu": "Batti / Lamp",
+    "clue": "A light on a table that helps you read in the dark.",
+    "example": "Turn on the lamp before reading.",
+    "tip": "Rhymes with camp."
+  },
+  {
+    "word": "SPOON",
+    "topic": "home",
+    "emoji": "🥄",
+    "urdu": "Chammach",
+    "clue": "A curved utensil used for eating soup or cereal.",
+    "example": "Use a clean spoon to stir your milk.",
+    "tip": "Starts with sp."
+  },
+  {
+    "word": "CUP",
+    "topic": "home",
+    "emoji": "☕",
+    "urdu": "Piyala / Cup",
+    "clue": "A small container with a handle for warm drinks.",
+    "example": "Grandma poured tea into a white cup.",
+    "tip": "Rhymes with up."
+  },
+  {
+    "word": "CLOCK",
+    "topic": "home",
+    "emoji": "🕒",
+    "urdu": "Ghadi",
+    "clue": "A round device on a wall or desk that tells the time.",
+    "example": "The wall clock says eight o'clock.",
+    "tip": "Starts with cl."
+  },
+  {
+    "word": "SOFA",
+    "topic": "home",
+    "emoji": "🛋️",
+    "urdu": "Sofa",
+    "clue": "A long soft seat in the living room for two or three people.",
+    "example": "Our family sits together on the soft sofa.",
+    "tip": "Two syllables: so-fa."
+  },
+  {
+    "word": "PILLOW",
+    "topic": "home",
+    "emoji": "🛌",
+    "urdu": "Takiya",
+    "clue": "A soft cushion you rest your head on when sleeping.",
+    "example": "Rest your sleepy head on the fluffy pillow.",
+    "tip": "Has two l letters."
+  },
+  {
+    "word": "BLANKET",
+    "topic": "home",
+    "emoji": "🧣",
+    "urdu": "Kambal",
+    "clue": "A warm soft cover that keeps you cozy in bed.",
+    "example": "Pull up the warm blanket on cold nights.",
+    "tip": "Starts with bl."
+  },
+  {
+    "word": "RUG",
+    "topic": "home",
+    "emoji": "🧶",
+    "urdu": "Qaleen / Chatai",
+    "clue": "A soft woven mat placed on the floor.",
+    "example": "The cat likes to nap on the soft rug.",
+    "tip": "Rhymes with hug."
+  },
+  {
+    "word": "MIRROR",
+    "topic": "home",
+    "emoji": "🪞",
+    "urdu": "Aaina",
+    "clue": "Smooth glass that shows your face when you look in it.",
+    "example": "Smile at yourself in the bathroom mirror.",
+    "tip": "Has three r letters."
+  },
+  {
+    "word": "SHELF",
+    "topic": "home",
+    "emoji": "📚",
+    "urdu": "Taak / Shelf",
+    "clue": "A flat board on a wall used to hold books or toys.",
+    "example": "Place the storybook back on the shelf.",
+    "tip": "Ends with lf."
+  },
+  {
+    "word": "DRAWER",
+    "topic": "home",
+    "emoji": "🗄️",
+    "urdu": "Daraz",
+    "clue": "A sliding box inside a desk or dresser for storing things.",
+    "example": "Keep your neat socks inside the top drawer.",
+    "tip": "Starts with dr."
+  },
+  {
+    "word": "CABINET",
+    "topic": "home",
+    "emoji": "🚪",
+    "urdu": "Almari",
+    "clue": "A cupboard with doors and shelves for dishes or supplies.",
+    "example": "Plates are stacked inside the kitchen cabinet.",
+    "tip": "Three syllables: cab-i-net."
+  },
+  {
+    "word": "CURTAIN",
+    "topic": "home",
+    "emoji": "🪟",
+    "urdu": "Parda",
+    "clue": "Cloth hanging over a window to block bright light.",
+    "example": "Pull the curtain open to see the sun.",
+    "tip": "Starts with cur."
+  },
+  {
+    "word": "FAN",
+    "topic": "home",
+    "emoji": "🌀",
+    "urdu": "Pankha",
+    "clue": "Spinning blades that blow cool air around a room.",
+    "example": "Turn on the ceiling fan in summer.",
+    "tip": "Rhymes with can."
+  },
+  {
+    "word": "BROOM",
+    "topic": "home",
+    "emoji": "🧹",
+    "urdu": "Jhadu",
+    "clue": "A long-handled brush used to sweep dust off the floor.",
+    "example": "Sweep the dry leaves with a broom.",
+    "tip": "Has two o letters."
+  },
+  {
+    "word": "MOP",
+    "topic": "home",
+    "emoji": "🧽",
+    "urdu": "Pocha",
+    "clue": "A soft sponge or cloth tool for washing wet floors.",
+    "example": "Dad cleaned the spilled juice with a mop.",
+    "tip": "Rhymes with hop."
+  },
+  {
+    "word": "BUCKET",
+    "topic": "home",
+    "emoji": "🪣",
+    "urdu": "Balti",
+    "clue": "A deep round container with a handle for carrying water.",
+    "example": "Fill the blue bucket with clean water.",
+    "tip": "Two syllables: buck-et."
+  },
+  {
+    "word": "SOAP",
+    "topic": "home",
+    "emoji": "🧼",
+    "urdu": "Sabun",
+    "clue": "What you rub with water to wash dirt off your hands.",
+    "example": "Always wash your hands with soap before meals.",
+    "tip": "Starts with s and has oa."
+  },
+  {
+    "word": "TOWEL",
+    "topic": "home",
+    "emoji": "🧻",
+    "urdu": "Tauliya",
+    "clue": "A soft cloth used to dry your wet hands or face.",
+    "example": "Dry your clean hands with a soft towel.",
+    "tip": "Starts with t."
+  },
+  {
+    "word": "SINK",
+    "topic": "home",
+    "emoji": "🚰",
+    "urdu": "Sink",
+    "clue": "A basin with a water tap for washing hands and dishes.",
+    "example": "Rinse the apple under the kitchen sink.",
+    "tip": "Rhymes with pink."
+  },
+  {
+    "word": "SHOWER",
+    "topic": "home",
+    "emoji": "🚿",
+    "urdu": "Shower",
+    "clue": "A spray of warm water you stand under to get clean.",
+    "example": "Take a quick warm shower after playing outside.",
+    "tip": "Starts with sh."
+  },
+  {
+    "word": "BATH",
+    "topic": "home",
+    "emoji": "🛁",
+    "urdu": "Nahana",
+    "clue": "A tub full of warm water for washing clean.",
+    "example": "The baby splashed bubbles during his warm bath.",
+    "tip": "Ends with th."
+  },
+  {
+    "word": "TOILET",
+    "topic": "home",
+    "emoji": "🚽",
+    "urdu": "Washroom",
+    "clue": "A clean bathroom fixture that flushes with water.",
+    "example": "Always wash your hands after using the toilet.",
+    "tip": "Two syllables: toi-let."
+  },
+  {
+    "word": "LOCK",
+    "topic": "home",
+    "emoji": "🔒",
+    "urdu": "Taala",
+    "clue": "A metal latch that keeps a door safely closed.",
+    "example": "Turn the key to open the front lock.",
+    "tip": "Rhymes with clock."
+  },
+  {
+    "word": "ROOF",
+    "topic": "home",
+    "emoji": "🏠",
+    "urdu": "Chhat",
+    "clue": "The top covering of a house that keeps out rain.",
+    "example": "Raindrops tapped gently on the red roof.",
+    "tip": "Has two o letters."
+  },
+  {
+    "word": "WALL",
+    "topic": "home",
+    "emoji": "🧱",
+    "urdu": "Deewar",
+    "clue": "A solid side of a room or building.",
+    "example": "Hang the colorful painting on the wall.",
+    "tip": "Rhymes with ball."
+  },
+  {
+    "word": "FLOOR",
+    "topic": "home",
+    "emoji": "🪵",
+    "urdu": "Farsh",
+    "clue": "The flat bottom surface of a room that you walk on.",
+    "example": "Pick up your toys from the floor.",
+    "tip": "Has two o letters."
+  },
+  {
+    "word": "STAIRS",
+    "topic": "home",
+    "emoji": "🪜",
+    "urdu": "Seedhiyan",
+    "clue": "Steps you walk up or down to reach another floor.",
+    "example": "Hold the handrail when walking down the stairs.",
+    "tip": "Starts with st."
+  },
+  {
+    "word": "GATE",
+    "topic": "home",
+    "emoji": "🚧",
+    "urdu": "Gate / Phaatak",
+    "clue": "A hinged door in a garden fence or yard wall.",
+    "example": "Close the garden gate behind you.",
+    "tip": "Rhymes with late."
+  },
+  {
+    "word": "GARDEN",
+    "topic": "home",
+    "emoji": "🌷",
+    "urdu": "Baghicha",
+    "clue": "A yard space where flowers and vegetables grow.",
+    "example": "We planted red roses in our home garden.",
+    "tip": "Gar + den."
+  },
+  {
+    "word": "PORCH",
+    "topic": "home",
+    "emoji": "🏡",
+    "urdu": "Baraamda",
+    "clue": "A covered step or sitting area at the front door.",
+    "example": "Grandpa sat on the sunny front porch.",
+    "tip": "Ends with ch."
+  },
+  {
+    "word": "YARD",
+    "topic": "home",
+    "emoji": "🌿",
+    "urdu": "Aangan",
+    "clue": "The grassy open ground around a house.",
+    "example": "Kids played tag in the green back yard.",
+    "tip": "Rhymes with card."
+  },
+  {
+    "word": "FENCE",
+    "topic": "home",
+    "emoji": "🪵",
+    "urdu": "Baad",
+    "clue": "A wooden or wire barrier around a yard.",
+    "example": "A painted white fence goes around the lawn.",
+    "tip": "Starts with f."
+  },
+  {
+    "word": "BELL",
+    "topic": "home",
+    "emoji": "🔔",
+    "urdu": "Ghanti",
+    "clue": "Something that rings to tell you someone is at the door.",
+    "example": "Ring the front bell when you arrive.",
+    "tip": "Ends with double l."
+  },
+  {
+    "word": "CANDLE",
+    "topic": "home",
+    "emoji": "🕯️",
+    "urdu": "Mombatti",
+    "clue": "A stick of wax with a wick that gives a gentle flame.",
+    "example": "Light a birthday candle on the cake.",
+    "tip": "Can + dle."
+  },
+  {
+    "word": "MATCH",
+    "topic": "home",
+    "emoji": "🔥",
+    "urdu": "Maachis",
+    "clue": "A small wooden stick used safely by adults to light a candle.",
+    "example": "Only grown-ups strike a match carefully.",
+    "tip": "Ends with tch."
+  },
+  {
+    "word": "RADIO",
+    "topic": "home",
+    "emoji": "📻",
+    "urdu": "Radio",
+    "clue": "A device that plays music and news over the air.",
+    "example": "We listened to cheerful music on the radio.",
+    "tip": "Starts with ra."
+  },
+  {
+    "word": "PHONE",
+    "topic": "home",
+    "emoji": "📱",
+    "urdu": "Phone",
+    "clue": "A device used to call and talk to family far away.",
+    "example": "Call Grandma on the phone to say hello.",
+    "tip": "Ph sounds like f."
+  },
+  {
+    "word": "SCREEN",
+    "topic": "home",
+    "emoji": "🖥️",
+    "urdu": "Screen",
+    "clue": "The flat glass front on a TV, tablet, or computer.",
+    "example": "Do not sit too close to the bright screen.",
+    "tip": "Starts with scr."
+  },
+  {
+    "word": "CAMERA",
+    "topic": "home",
+    "emoji": "📷",
+    "urdu": "Camera",
+    "clue": "A tool used to take happy family photographs.",
+    "example": "Smile bright for the family camera!",
+    "tip": "Three syllables: cam-er-a."
+  },
+  {
+    "word": "BATTERY",
+    "topic": "home",
+    "emoji": "🔋",
+    "urdu": "Battery",
+    "clue": "A power cell that makes toys and flashlights work.",
+    "example": "Put a fresh battery inside the toy car.",
+    "tip": "Has two t letters."
+  },
+  {
+    "word": "CHARGER",
+    "topic": "home",
+    "emoji": "🔌",
+    "urdu": "Charger",
+    "clue": "A cable that fills a phone or tablet with power.",
+    "example": "Plug the charger into the wall safely.",
+    "tip": "Starts with ch."
+  },
+  {
+    "word": "BASKET",
+    "topic": "home",
+    "emoji": "🧺",
+    "urdu": "Tokri",
+    "clue": "A woven container used to hold fruit, toys, or laundry.",
+    "example": "Put folded clothes inside the laundry basket.",
+    "tip": "Bas + ket."
+  },
+  {
+    "word": "BOX",
+    "topic": "home",
+    "emoji": "📦",
+    "urdu": "Dabba",
+    "clue": "A square cardboard or wooden container with sides.",
+    "example": "Pack your markers inside the blue box.",
+    "tip": "Rhymes with fox."
+  },
+  {
+    "word": "MOTHER",
+    "topic": "family",
+    "emoji": "👩",
+    "urdu": "Ammi / Maa",
+    "clue": "A loving mom who cares for her children.",
+    "example": "My mother reads me a bedtime story.",
+    "tip": "Starts with M."
+  },
+  {
+    "word": "FATHER",
+    "topic": "family",
+    "emoji": "👨",
+    "urdu": "Abbu / Baap",
+    "clue": "A loving dad who guides and protects his family.",
+    "example": "My father helps me ride my bicycle.",
+    "tip": "Starts with F."
+  },
+  {
+    "word": "SISTER",
+    "topic": "family",
+    "emoji": "👧",
+    "urdu": "Behan",
+    "clue": "A girl who shares the same parents as you.",
+    "example": "My little sister loves drawing butterflies.",
+    "tip": "Starts with sis."
+  },
+  {
+    "word": "BROTHER",
+    "topic": "family",
+    "emoji": "👦",
+    "urdu": "Bhai",
+    "clue": "A boy who shares the same parents as you.",
+    "example": "My brother and I play catch outside.",
+    "tip": "Starts with br."
+  },
+  {
+    "word": "FRIEND",
+    "topic": "family",
+    "emoji": "🤝",
+    "urdu": "Dost",
+    "clue": "Someone you enjoy playing with, talking to, and helping.",
+    "example": "A kind friend shares toys at school.",
+    "tip": "Remember i before e."
+  },
+  {
+    "word": "TEACHER",
+    "topic": "family",
+    "emoji": "👩‍🏫",
+    "urdu": "Ustad / Teacher",
+    "clue": "A person at school who helps children learn.",
+    "example": "Our teacher smiled when we read aloud.",
+    "tip": "Teach + er."
+  },
+  {
+    "word": "BABY",
+    "topic": "family",
+    "emoji": "👶",
+    "urdu": "Chhota Bachcha",
+    "clue": "A very young child just learning to smile and crawl.",
+    "example": "The happy baby clapped his tiny hands.",
+    "tip": "Two b letters."
+  },
+  {
+    "word": "DOCTOR",
+    "topic": "family",
+    "emoji": "🩺",
+    "urdu": "Doctor",
+    "clue": "A trained helper who cares for people when they feel sick.",
+    "example": "The kind doctor checked my sore throat.",
+    "tip": "Ends with tor."
+  },
+  {
+    "word": "NEIGHBOR",
+    "topic": "family",
+    "emoji": "🏡",
+    "urdu": "Hamsaya / Padosi",
+    "clue": "A person who lives in the home next door to yours.",
+    "example": "We wave hello to our friendly neighbor.",
+    "tip": "Starts with neigh."
+  },
+  {
+    "word": "GRANDMA",
+    "topic": "family",
+    "emoji": "👵",
+    "urdu": "Dadi / Nani",
+    "clue": "The loving mother of your mother or father.",
+    "example": "Grandma bakes warm cookies on Sundays.",
+    "tip": "Grand + ma."
+  },
+  {
+    "word": "GRANDPA",
+    "topic": "family",
+    "emoji": "👴",
+    "urdu": "Dada / Nana",
+    "clue": "The loving father of your mother or father.",
+    "example": "Grandpa tells funny stories about his childhood.",
+    "tip": "Grand + pa."
+  },
+  {
+    "word": "AUNT",
+    "topic": "family",
+    "emoji": "👩",
+    "urdu": "Khala / Phuppo",
+    "clue": "The sister of your mother or father.",
+    "example": "My aunt brought fresh mangoes for us.",
+    "tip": "Spelled a-u-n-t."
+  },
+  {
+    "word": "UNCLE",
+    "topic": "family",
+    "emoji": "👨",
+    "urdu": "Mamu / Chacha",
+    "clue": "The brother of your mother or father.",
+    "example": "My uncle taught me how to fly a kite.",
+    "tip": "Starts with un."
+  },
+  {
+    "word": "COUSIN",
+    "topic": "family",
+    "emoji": "🧑‍🤝‍🧑",
+    "urdu": "Cousin",
+    "clue": "The child of your aunt or uncle.",
+    "example": "My cousin came over to play board games.",
+    "tip": "Starts with cou."
+  },
+  {
+    "word": "FAMILY",
+    "topic": "family",
+    "emoji": "👨‍👩‍👧‍👦",
+    "urdu": "Khandan / Gharwale",
+    "clue": "Parents, children, and relatives who love and support each other.",
+    "example": "Our family eats dinner together every night.",
+    "tip": "Three syllables: fam-i-ly."
+  },
+  {
+    "word": "PARENT",
+    "topic": "family",
+    "emoji": "👪",
+    "urdu": "Walid / Walida",
+    "clue": "A mother or father who raises and cares for a child.",
+    "example": "Every parent wants their child to stay safe.",
+    "tip": "Starts with par."
+  },
+  {
+    "word": "CHILD",
+    "topic": "family",
+    "emoji": "🧒",
+    "urdu": "Bachcha",
+    "clue": "A young boy or girl growing up.",
+    "example": "Every child deserves kindness and good books.",
+    "tip": "Starts with ch."
+  },
+  {
+    "word": "SON",
+    "topic": "family",
+    "emoji": "👦",
+    "urdu": "Beta",
+    "clue": "A boy in relation to his mother and father.",
+    "example": "The proud parents cheered for their son.",
+    "tip": "Sounds like sun."
+  },
+  {
+    "word": "DAUGHTER",
+    "topic": "family",
+    "emoji": "👧",
+    "urdu": "Beti",
+    "clue": "A girl in relation to her mother and father.",
+    "example": "She is the kind daughter of our neighbor.",
+    "tip": "Silent gh in the middle."
+  },
+  {
+    "word": "HUSBAND",
+    "topic": "family",
+    "emoji": "🤵",
+    "urdu": "Shohar",
+    "clue": "A married man in a family.",
+    "example": "The husband helped carry heavy grocery bags.",
+    "tip": "Hus + band."
+  },
+  {
+    "word": "WIFE",
+    "topic": "family",
+    "emoji": "👰",
+    "urdu": "Biwi",
+    "clue": "A married woman in a family.",
+    "example": "His wife smiled and welcomed the guests.",
+    "tip": "Rhymes with life."
+  },
+  {
+    "word": "GUEST",
+    "topic": "family",
+    "emoji": "🙋",
+    "urdu": "Mehmaan",
+    "clue": "A visitor whom you welcome warmly to your home.",
+    "example": "Offer fresh water to every guest at home.",
+    "tip": "Starts with gu."
+  },
+  {
+    "word": "HELPER",
+    "topic": "family",
+    "emoji": "🙌",
+    "urdu": "Madadgar",
+    "clue": "Someone who lends a hand to make work easier.",
+    "example": "Be a cheerful helper in your classroom.",
+    "tip": "Help + er."
+  },
+  {
+    "word": "NURSE",
+    "topic": "family",
+    "emoji": "👩‍⚕️",
+    "urdu": "Nurse",
+    "clue": "A caring medical worker who helps patients feel better.",
+    "example": "The gentle nurse put a bandage on my knee.",
+    "tip": "Starts with n."
+  },
+  {
+    "word": "DENTIST",
+    "topic": "family",
+    "emoji": "🦷",
+    "urdu": "Daanton ka Doctor",
+    "clue": "A tooth doctor who keeps your smile healthy and bright.",
+    "example": "Visit the dentist twice a year for clean teeth.",
+    "tip": "Starts with dent."
+  },
+  {
+    "word": "DRIVER",
+    "topic": "family",
+    "emoji": "🚌",
+    "urdu": "Driver",
+    "clue": "A person who safely steers a bus, car, or truck.",
+    "example": "Say thank you to the school bus driver.",
+    "tip": "Drive + r."
+  },
+  {
+    "word": "FARMER",
+    "topic": "family",
+    "emoji": "🧑‍🌾",
+    "urdu": "Kisan",
+    "clue": "A hard worker who grows grains, fruits, and vegetables.",
+    "example": "The farmer waters green crops at sunrise.",
+    "tip": "Farm + er."
+  },
+  {
+    "word": "BAKER",
+    "topic": "family",
+    "emoji": "🧑‍🍳",
+    "urdu": "Nanbai / Baker",
+    "clue": "Someone who bakes fresh bread, rolls, and cakes.",
+    "example": "The baker pulled warm bread from the oven.",
+    "tip": "Bake + r."
+  },
+  {
+    "word": "COOK",
+    "topic": "family",
+    "emoji": "🍳",
+    "urdu": "Bawarchi",
+    "clue": "A person who prepares tasty meals in a kitchen.",
+    "example": "The camp cook made warm vegetable soup.",
+    "tip": "Has two o letters."
+  },
+  {
+    "word": "TAILOR",
+    "topic": "family",
+    "emoji": "🪡",
+    "urdu": "Darzi",
+    "clue": "A skilled worker who sews and fixes clothes.",
+    "example": "The tailor stitched a new button on my coat.",
+    "tip": "Starts with tai."
+  },
+  {
+    "word": "PAINTER",
+    "topic": "family",
+    "emoji": "🎨",
+    "urdu": "Painter",
+    "clue": "An artist or worker who paints pictures or walls.",
+    "example": "The painter mixed bright blue and yellow paint.",
+    "tip": "Paint + er."
+  },
+  {
+    "word": "SINGER",
+    "topic": "family",
+    "emoji": "🎤",
+    "urdu": "Gulu-kar / Singer",
+    "clue": "A person who makes music with a pleasant voice.",
+    "example": "The singer performed a joyful morning song.",
+    "tip": "Sing + er."
+  },
+  {
+    "word": "WRITER",
+    "topic": "family",
+    "emoji": "✍️",
+    "urdu": "Musannif / Writer",
+    "clue": "A person who writes stories, poems, or books.",
+    "example": "Every writer starts by learning simple words.",
+    "tip": "Silent w at the start."
+  },
+  {
+    "word": "PLAYER",
+    "topic": "family",
+    "emoji": "🏅",
+    "urdu": "Khiladi",
+    "clue": "Someone who takes part in a sport or word game.",
+    "example": "Each player gets a fair turn to answer.",
+    "tip": "Play + er."
+  },
+  {
+    "word": "STUDENT",
+    "topic": "family",
+    "emoji": "🎒",
+    "urdu": "Talib-e-Ilm",
+    "clue": "A boy or girl who studies and learns at school.",
+    "example": "An eager student asks thoughtful questions.",
+    "tip": "Starts with stu."
+  },
+  {
+    "word": "LEADER",
+    "topic": "family",
+    "emoji": "🧭",
+    "urdu": "Rehnuma / Leader",
+    "clue": "Someone who guides a group kindly and fairly.",
+    "example": "A good leader listens to everyone on the team.",
+    "tip": "Lead + er."
+  },
+  {
+    "word": "GUARD",
+    "topic": "family",
+    "emoji": "🛡️",
+    "urdu": "Chaukidar",
+    "clue": "A person who watches over a building to keep it safe.",
+    "example": "The school guard waves hello every morning.",
+    "tip": "Starts with gu."
+  },
+  {
+    "word": "POSTMAN",
+    "topic": "family",
+    "emoji": "📬",
+    "urdu": "Daakiya",
+    "clue": "A helper who delivers letters and parcels to homes.",
+    "example": "The postman dropped a birthday card in our box.",
+    "tip": "Post + man."
+  },
+  {
+    "word": "PILOT",
+    "topic": "family",
+    "emoji": "✈️",
+    "urdu": "Pilot",
+    "clue": "A trained person who flies an airplane safely in the sky.",
+    "example": "The airplane pilot welcomed everyone aboard.",
+    "tip": "Two syllables: pi-lot."
+  },
+  {
+    "word": "SAILOR",
+    "topic": "family",
+    "emoji": "⛵",
+    "urdu": "Mallah",
+    "clue": "A person who works on a boat or ship at sea.",
+    "example": "The sailor watched the wind fill the white sails.",
+    "tip": "Sail + or."
+  },
+  {
+    "word": "SOLDIER",
+    "topic": "family",
+    "emoji": "🎖️",
+    "urdu": "Fauji / Sipahi",
+    "clue": "A brave person who serves to protect their country.",
+    "example": "The soldier stood tall during the morning parade.",
+    "tip": "Starts with sol."
+  },
+  {
+    "word": "POLICE",
+    "topic": "family",
+    "emoji": "🚓",
+    "urdu": "Police",
+    "clue": "Officers who help keep neighborhoods safe and calm.",
+    "example": "Ask a police officer if you ever get lost.",
+    "tip": "Ends with ice sound."
+  },
+  {
+    "word": "JUDGE",
+    "topic": "family",
+    "emoji": "⚖️",
+    "urdu": "Judge / Munsif",
+    "clue": "A fair person who decides rules in a court or contest.",
+    "example": "The art contest judge praised every drawing.",
+    "tip": "Ends with dge."
+  },
+  {
+    "word": "WORKER",
+    "topic": "family",
+    "emoji": "🛠️",
+    "urdu": "Mazdoor / Worker",
+    "clue": "Anyone who does a helpful job with skill and care.",
+    "example": "Every worker in our town helps build community.",
+    "tip": "Work + er."
+  },
+  {
+    "word": "PARTNER",
+    "topic": "family",
+    "emoji": "🤜",
+    "urdu": "Saathi",
+    "clue": "A teammate who works side by side with you.",
+    "example": "Practice spelling words with a study partner.",
+    "tip": "Part + ner."
+  },
+  {
+    "word": "TEAM",
+    "topic": "family",
+    "emoji": "🏆",
+    "urdu": "Team",
+    "clue": "A group of people working together toward one goal.",
+    "example": "Our reading team solved every puzzle together.",
+    "tip": "Has ea in the middle."
+  },
+  {
+    "word": "CROWD",
+    "topic": "family",
+    "emoji": "👥",
+    "urdu": "Bheed / Hujoom",
+    "clue": "A large group of people gathered in one place.",
+    "example": "A cheerful crowd clapped after the school play.",
+    "tip": "Starts with cr."
+  },
+  {
+    "word": "PERSON",
+    "topic": "family",
+    "emoji": "🧑",
+    "urdu": "Shakhs / Insaan",
+    "clue": "One individual man, woman, or child.",
+    "example": "Be polite to every person you meet today.",
+    "tip": "Per + son."
+  },
+  {
+    "word": "PEOPLE",
+    "topic": "family",
+    "emoji": "🧑‍🤝‍🧑",
+    "urdu": "Log",
+    "clue": "More than one person together in a place or group.",
+    "example": "Kind people make the whole world brighter.",
+    "tip": "Starts with peo."
+  },
+  {
+    "word": "HOST",
+    "topic": "family",
+    "emoji": "🫖",
+    "urdu": "Mezban",
+    "clue": "The welcoming person who invites guests to a home or event.",
+    "example": "Our host served warm tea and sweet biscuits.",
+    "tip": "Rhymes with most."
+  },
+  {
+    "word": "BOOK",
+    "topic": "school",
+    "emoji": "📖",
+    "urdu": "Kitab",
+    "clue": "Pages with words and pictures bound inside a cover.",
+    "example": "Open your English book to page one.",
+    "tip": "Rhymes with look."
+  },
+  {
+    "word": "PENCIL",
+    "topic": "school",
+    "emoji": "✏️",
+    "urdu": "Pencil",
+    "clue": "A wooden tool with lead inside for writing and drawing.",
+    "example": "I write neat letters with my yellow pencil.",
+    "tip": "Pen + cil."
+  },
+  {
+    "word": "PAPER",
+    "topic": "school",
+    "emoji": "📄",
+    "urdu": "Kaghaz",
+    "clue": "A thin flat sheet used for writing or drawing.",
+    "example": "Fold the white paper into a sailboat.",
+    "tip": "Starts with pa."
+  },
+  {
+    "word": "BAG",
+    "topic": "school",
+    "emoji": "🎒",
+    "urdu": "Basta / Bag",
+    "clue": "A pack you carry on your back for school books.",
+    "example": "Pack your notebook inside your school bag.",
+    "tip": "Rhymes with tag."
+  },
+  {
+    "word": "DESK",
+    "topic": "school",
+    "emoji": "🏫",
+    "urdu": "Desk",
+    "clue": "A student table in a classroom where you write.",
+    "example": "Keep your crayons tidy on your desk.",
+    "tip": "Ends with sk."
+  },
+  {
+    "word": "SCHOOL",
+    "topic": "school",
+    "emoji": "🏫",
+    "urdu": "School",
+    "clue": "The place where children go to learn and make friends.",
+    "example": "We walk to school happily each morning.",
+    "tip": "Starts with sch."
+  },
+  {
+    "word": "CLASS",
+    "topic": "school",
+    "emoji": "🧑‍🎓",
+    "urdu": "Jamaat / Class",
+    "clue": "A group of students learning together in one room.",
+    "example": "Our class sang an English alphabet song.",
+    "tip": "Ends with double s."
+  },
+  {
+    "word": "STORY",
+    "topic": "school",
+    "emoji": "📚",
+    "urdu": "Kahani",
+    "clue": "A tale about characters and adventures to read or hear.",
+    "example": "Tell me a fun story about a wise owl.",
+    "tip": "Starts with st."
+  },
+  {
+    "word": "WRITE",
+    "topic": "school",
+    "emoji": "📝",
+    "urdu": "Likhna",
+    "clue": "To put letters and words onto paper with a pen.",
+    "example": "I can write my full name neatly.",
+    "tip": "Silent w before r."
+  },
+  {
+    "word": "READ",
+    "topic": "school",
+    "emoji": "👓",
+    "urdu": "Padhna",
+    "clue": "To look at printed words and understand their meaning.",
+    "example": "We read five new English words every day.",
+    "tip": "Has ea in the middle."
+  },
+  {
+    "word": "PEN",
+    "topic": "school",
+    "emoji": "🖊️",
+    "urdu": "Qalam / Pen",
+    "clue": "A writing tool filled with ink.",
+    "example": "Sign your drawing with a blue ink pen.",
+    "tip": "Rhymes with ten."
+  },
+  {
+    "word": "ERASER",
+    "topic": "school",
+    "emoji": "🧽",
+    "urdu": "Rubber / Eraser",
+    "clue": "A soft rubber block that rubs away pencil marks.",
+    "example": "Use an eraser to fix a small mistake.",
+    "tip": "Starts with e."
+  },
+  {
+    "word": "RULER",
+    "topic": "school",
+    "emoji": "📏",
+    "urdu": "Scale / Ruler",
+    "clue": "A straight strip marked in numbers to measure length.",
+    "example": "Draw a straight line using your plastic ruler.",
+    "tip": "Rul + er."
+  },
+  {
+    "word": "CHALK",
+    "topic": "school",
+    "emoji": "🖍️",
+    "urdu": "Chalk",
+    "clue": "A soft white stick used to write on a blackboard.",
+    "example": "The teacher wrote new words with white chalk.",
+    "tip": "Has a silent l."
+  },
+  {
+    "word": "BOARD",
+    "topic": "school",
+    "emoji": "🧑‍🏫",
+    "urdu": "Takhta-e-Siyah / Board",
+    "clue": "The large flat wall panel where teachers write lessons.",
+    "example": "Look up at the board to copy the spelling.",
+    "tip": "Has oa in the middle."
+  },
+  {
+    "word": "CRAYON",
+    "topic": "school",
+    "emoji": "🖍️",
+    "urdu": "Rangin Pencil",
+    "clue": "A colored wax stick used by kids for drawing.",
+    "example": "Color the sunny sky with a blue crayon.",
+    "tip": "Starts with cr."
+  },
+  {
+    "word": "GLUE",
+    "topic": "school",
+    "emoji": "🧴",
+    "urdu": "Gond / Glue",
+    "clue": "A sticky liquid used to join paper shapes together.",
+    "example": "Put a tiny drop of glue on the paper star.",
+    "tip": "Rhymes with blue."
+  },
+  {
+    "word": "SCISSORS",
+    "topic": "school",
+    "emoji": "✂️",
+    "urdu": "Qainchi",
+    "clue": "Two metal blades used carefully to cut paper.",
+    "example": "Use safety scissors to cut out the triangle.",
+    "tip": "Starts with sc."
+  },
+  {
+    "word": "NOTEBOOK",
+    "topic": "school",
+    "emoji": "📓",
+    "urdu": "Copy / Notebook",
+    "clue": "A book of lined blank pages for writing notes.",
+    "example": "Write today's date inside your notebook.",
+    "tip": "Note + book."
+  },
+  {
+    "word": "FOLDER",
+    "topic": "school",
+    "emoji": "📁",
+    "urdu": "Folder",
+    "clue": "A folded cover that keeps loose school papers neat.",
+    "example": "Slip your homework sheet inside the green folder.",
+    "tip": "Fold + er."
+  },
+  {
+    "word": "PAGE",
+    "topic": "school",
+    "emoji": "📃",
+    "urdu": "Safha / Page",
+    "clue": "One side of a sheet of paper inside a book.",
+    "example": "Turn to the next page to see the picture.",
+    "tip": "Rhymes with cage."
+  },
+  {
+    "word": "LINE",
+    "topic": "school",
+    "emoji": "➖",
+    "urdu": "Lakeer / Line",
+    "clue": "A straight mark drawn across a page, or a row of words.",
+    "example": "Write your words neatly on the top line.",
+    "tip": "Rhymes with fine."
+  },
+  {
+    "word": "WORD",
+    "topic": "school",
+    "emoji": "🔤",
+    "urdu": "Lafz",
+    "clue": "Letters put together that have a clear meaning.",
+    "example": "Learn one new English word every morning.",
+    "tip": "Starts with w."
+  },
+  {
+    "word": "LETTER",
+    "topic": "school",
+    "emoji": "🔠",
+    "urdu": "Harf / Letter",
+    "clue": "A single character from A to Z, or a written note.",
+    "example": "The letter A is the first letter of the alphabet.",
+    "tip": "Has double t."
+  },
+  {
+    "word": "NUMBER",
+    "topic": "school",
+    "emoji": "🔢",
+    "urdu": "Adad / Number",
+    "clue": "A symbol or word used for counting like one, two, three.",
+    "example": "Write the number ten at the top of the sheet.",
+    "tip": "Num + ber."
+  },
+  {
+    "word": "COUNT",
+    "topic": "school",
+    "emoji": "🧮",
+    "urdu": "Ginna",
+    "clue": "To name numbers in order one by one.",
+    "example": "Let us count all the apples in the basket.",
+    "tip": "Starts with c."
+  },
+  {
+    "word": "ADD",
+    "topic": "school",
+    "emoji": "➕",
+    "urdu": "Jama Karna",
+    "clue": "To put two amounts together to find the total.",
+    "example": "If you add two and three, you get five.",
+    "tip": "Has double d."
+  },
+  {
+    "word": "QUIZ",
+    "topic": "school",
+    "emoji": "❓",
+    "urdu": "Imtehan / Quiz",
+    "clue": "A short fun check of what you have learned.",
+    "example": "Our Friday spelling quiz was easy and fun.",
+    "tip": "Starts with qu."
+  },
+  {
+    "word": "TEST",
+    "topic": "school",
+    "emoji": "📋",
+    "urdu": "Test",
+    "clue": "Questions that show how well you know a lesson.",
+    "example": "Study your words calmly before the spelling test.",
+    "tip": "Rhymes with best."
+  },
+  {
+    "word": "GRADE",
+    "topic": "school",
+    "emoji": "⭐",
+    "urdu": "Darja / Grade",
+    "clue": "Your school year level or a mark on your work.",
+    "example": "She worked hard and got a great grade.",
+    "tip": "Starts with gr."
+  },
+  {
+    "word": "LESSON",
+    "topic": "school",
+    "emoji": "📖",
+    "urdu": "Sabaq",
+    "clue": "A short unit of learning taught in class.",
+    "example": "Today's English lesson is about daily words.",
+    "tip": "Has double s."
+  },
+  {
+    "word": "HOMEWORK",
+    "topic": "school",
+    "emoji": "🏠",
+    "urdu": "Home Work",
+    "clue": "Practice work you finish quietly at home after school.",
+    "example": "Finish your reading homework before dinner.",
+    "tip": "Home + work."
+  },
+  {
+    "word": "LIBRARY",
+    "topic": "school",
+    "emoji": "🏛️",
+    "urdu": "Kutub-khana / Library",
+    "clue": "A quiet room full of books you can borrow and read.",
+    "example": "We picked three picture books from the library.",
+    "tip": "Starts with lib."
+  },
+  {
+    "word": "MAP",
+    "topic": "school",
+    "emoji": "🗺️",
+    "urdu": "Naqsha",
+    "clue": "A flat drawing showing countries, oceans, and cities.",
+    "example": "Find your home city on the classroom map.",
+    "tip": "Rhymes with cap."
+  },
+  {
+    "word": "GLOBE",
+    "topic": "school",
+    "emoji": "🌍",
+    "urdu": "Globe",
+    "clue": "A round ball model showing the whole planet Earth.",
+    "example": "Spin the globe gently to see all the oceans.",
+    "tip": "Starts with gl."
+  },
+  {
+    "word": "SCIENCE",
+    "topic": "school",
+    "emoji": "🔬",
+    "urdu": "Science",
+    "clue": "Learning how plants, weather, animals, and the world work.",
+    "example": "In science class we watched seeds sprout.",
+    "tip": "Starts with sc."
+  },
+  {
+    "word": "ART",
+    "topic": "school",
+    "emoji": "🎨",
+    "urdu": "Art / Fann",
+    "clue": "Drawing, painting, and making creative things by hand.",
+    "example": "We painted colorful rainbows in art class.",
+    "tip": "Three letters: a-r-t."
+  },
+  {
+    "word": "MUSIC",
+    "topic": "school",
+    "emoji": "🎵",
+    "urdu": "Mausiqi / Music",
+    "clue": "Pleasant sounds made by singing or instruments.",
+    "example": "Children clapped along to the happy music.",
+    "tip": "Starts with mu."
+  },
+  {
+    "word": "MATH",
+    "topic": "school",
+    "emoji": "➗",
+    "urdu": "Hisab / Math",
+    "clue": "Learning about numbers, counting, and shapes.",
+    "example": "Counting coins helps us practice math.",
+    "tip": "Ends with th."
+  },
+  {
+    "word": "HISTORY",
+    "topic": "school",
+    "emoji": "🏺",
+    "urdu": "Tareekh / History",
+    "clue": "Stories of real people and events from long ago.",
+    "example": "We read an interesting history story today.",
+    "tip": "Starts with his."
+  },
+  {
+    "word": "SPELL",
+    "topic": "school",
+    "emoji": "🔡",
+    "urdu": "Hijje Karna",
+    "clue": "To name or write the letters of a word in order.",
+    "example": "Can you spell the word school aloud?",
+    "tip": "Has double l."
+  },
+  {
+    "word": "STUDY",
+    "topic": "school",
+    "emoji": "📖",
+    "urdu": "Padhai Karna",
+    "clue": "To spend calm time reading and learning a subject.",
+    "example": "Find a quiet desk to study your vocabulary.",
+    "tip": "Starts with st."
+  },
+  {
+    "word": "LEARN",
+    "topic": "school",
+    "emoji": "🌱",
+    "urdu": "Seekhna",
+    "clue": "To gain new knowledge or a new skill.",
+    "example": "Children learn fast when games are fun.",
+    "tip": "Contains ear inside."
+  },
+  {
+    "word": "TEACH",
+    "topic": "school",
+    "emoji": "👩‍🏫",
+    "urdu": "Padhana / Sikhana",
+    "clue": "To show or explain how to do or understand something.",
+    "example": "Older brothers can teach younger kids new words.",
+    "tip": "Ends with ch."
+  },
+  {
+    "word": "ANSWER",
+    "topic": "school",
+    "emoji": "💡",
+    "urdu": "Jawab",
+    "clue": "What you say or write in reply to a question.",
+    "example": "Raise your hand when you know the answer.",
+    "tip": "Silent w in the middle."
+  },
+  {
+    "word": "QUESTION",
+    "topic": "school",
+    "emoji": "❔",
+    "urdu": "Sawal",
+    "clue": "Something you ask when you want to learn or know more.",
+    "example": "Ask a question whenever you feel curious.",
+    "tip": "Starts with qu."
+  },
+  {
+    "word": "CHECK",
+    "topic": "school",
+    "emoji": "✅",
+    "urdu": "Jaanch Karna",
+    "clue": "To look closely to make sure something is right.",
+    "example": "Always check your spelling before turning it in.",
+    "tip": "Starts with ch."
+  },
+  {
+    "word": "MARK",
+    "topic": "school",
+    "emoji": "🖍️",
+    "urdu": "Nishan",
+    "clue": "A small line, dot, or score written on paper.",
+    "example": "Put a neat check mark beside finished words.",
+    "tip": "Rhymes with park."
+  },
+  {
+    "word": "PRIZE",
+    "topic": "school",
+    "emoji": "🏆",
+    "urdu": "Inaam",
+    "clue": "A reward given for great effort or winning a game.",
+    "example": "Every reader won a gold star prize today.",
+    "tip": "Starts with pr."
+  },
+  {
+    "word": "RECESS",
+    "topic": "school",
+    "emoji": "🛝",
+    "urdu": "Tafreeh / Break",
+    "clue": "A happy break time at school to play outside.",
+    "example": "Friends raced on the swings during recess.",
+    "tip": "Two syllables: re-cess."
+  },
+  {
+    "word": "WALK",
+    "topic": "actions",
+    "emoji": "🚶",
+    "urdu": "Chalna",
+    "clue": "To move forward slowly on foot, step by step.",
+    "example": "Let us walk safely on the sidewalk.",
+    "tip": "Silent l; rhymes with talk."
+  },
+  {
+    "word": "RUN",
+    "topic": "actions",
+    "emoji": "🏃",
+    "urdu": "Daudna",
+    "clue": "To move fast across the ground using your legs.",
+    "example": "Children run happily across the sunny field.",
+    "tip": "Rhymes with sun."
+  },
+  {
+    "word": "SLEEP",
+    "topic": "actions",
+    "emoji": "😴",
+    "urdu": "Sona",
+    "clue": "To close your eyes and rest at night.",
+    "example": "Good sleep keeps your mind fresh and bright.",
+    "tip": "Has double e."
+  },
+  {
+    "word": "EAT",
+    "topic": "actions",
+    "emoji": "🍽️",
+    "urdu": "Khana",
+    "clue": "To chew and swallow healthy food.",
+    "example": "Wash your hands before you eat breakfast.",
+    "tip": "Rhymes with seat."
+  },
+  {
+    "word": "DRINK",
+    "topic": "actions",
+    "emoji": "🥤",
+    "urdu": "Peena",
+    "clue": "To swallow water, milk, or juice when thirsty.",
+    "example": "Drink plenty of clean water every day.",
+    "tip": "Starts with dr."
+  },
+  {
+    "word": "SMILE",
+    "topic": "actions",
+    "emoji": "😊",
+    "urdu": "Muskurana",
+    "clue": "To curve your lips happily when you feel glad.",
+    "example": "A warm smile makes new friends feel welcome.",
+    "tip": "Ends with mile."
+  },
+  {
+    "word": "HELP",
+    "topic": "actions",
+    "emoji": "🤲",
+    "urdu": "Madad Karna",
+    "clue": "To make someone else's work easier through kindness.",
+    "example": "I help my parents set the dinner table.",
+    "tip": "Ends with lp."
+  },
+  {
+    "word": "SHARE",
+    "topic": "actions",
+    "emoji": "🎁",
+    "urdu": "Bantna",
+    "clue": "To let someone else enjoy part of what you have.",
+    "example": "Good friends share crayons in art class.",
+    "tip": "Starts with sh."
+  },
+  {
+    "word": "CLEAN",
+    "topic": "actions",
+    "emoji": "🧹",
+    "urdu": "Saaf Karna",
+    "clue": "To wash or tidy away dirt and clutter.",
+    "example": "Let us clean our room after playtime.",
+    "tip": "Starts with cl."
+  },
+  {
+    "word": "PLAY",
+    "topic": "actions",
+    "emoji": "⚽",
+    "urdu": "Khelna",
+    "clue": "To enjoy games, toys, or time with friends.",
+    "example": "We play English word games every evening.",
+    "tip": "Rhymes with day."
+  },
+  {
+    "word": "JUMP",
+    "topic": "actions",
+    "emoji": "🦘",
+    "urdu": "Koodna",
+    "clue": "To push off the ground with both feet into the air.",
+    "example": "Can you jump over the painted line?",
+    "tip": "Starts with j."
+  },
+  {
+    "word": "HOP",
+    "topic": "actions",
+    "emoji": "🐇",
+    "urdu": "Uchalna",
+    "clue": "To spring lightly on one foot or like a rabbit.",
+    "example": "Little frogs hop from stone to stone.",
+    "tip": "Rhymes with top."
+  },
+  {
+    "word": "SKIP",
+    "topic": "actions",
+    "emoji": "🪢",
+    "urdu": "Rassi Koodna / Uchalna",
+    "clue": "To step and hop lightly from foot to foot.",
+    "example": "Girls skip happily along the garden path.",
+    "tip": "Starts with sk."
+  },
+  {
+    "word": "CLIMB",
+    "topic": "actions",
+    "emoji": "🧗",
+    "urdu": "Chadhna",
+    "clue": "To go up a ladder, hill, or tree using hands and feet.",
+    "example": "Squirrels climb quickly up tall oak trees.",
+    "tip": "Silent b at the end."
+  },
+  {
+    "word": "SWIM",
+    "topic": "actions",
+    "emoji": "🏊",
+    "urdu": "Tairna",
+    "clue": "To move through water using your arms and legs.",
+    "example": "Ducks swim smoothly across the calm pond.",
+    "tip": "Starts with sw."
+  },
+  {
+    "word": "DANCE",
+    "topic": "actions",
+    "emoji": "💃",
+    "urdu": "Naachna",
+    "clue": "To move your body happily in rhythm with music.",
+    "example": "Children dance when the cheerful song plays.",
+    "tip": "Ends with nce."
+  },
+  {
+    "word": "SING",
+    "topic": "actions",
+    "emoji": "🎶",
+    "urdu": "Gaana",
+    "clue": "To make musical words and tunes with your voice.",
+    "example": "Birds sing sweet songs in the morning.",
+    "tip": "Rhymes with ring."
+  },
+  {
+    "word": "LAUGH",
+    "topic": "actions",
+    "emoji": "😂",
+    "urdu": "Hansna",
+    "clue": "To make happy sounds when something is funny.",
+    "example": "Funny jokes make everyone laugh together.",
+    "tip": "Gh sounds like f."
+  },
+  {
+    "word": "CRY",
+    "topic": "actions",
+    "emoji": "😢",
+    "urdu": "Rona",
+    "clue": "To shed tears when feeling sad or hurt.",
+    "example": "Do not cry, your friend will help you.",
+    "tip": "Rhymes with try."
+  },
+  {
+    "word": "SHOUT",
+    "topic": "actions",
+    "emoji": "📣",
+    "urdu": "Chilana",
+    "clue": "To call out in a very loud voice.",
+    "example": "Please use a calm voice and do not shout indoors.",
+    "tip": "Starts with sh."
+  },
+  {
+    "word": "WHISPER",
+    "topic": "actions",
+    "emoji": "🤫",
+    "urdu": "Sargoshi Karna",
+    "clue": "To speak very softly so only someone nearby hears.",
+    "example": "We whisper quietly inside the school library.",
+    "tip": "Starts with wh."
+  },
+  {
+    "word": "TALK",
+    "topic": "actions",
+    "emoji": "🗣️",
+    "urdu": "Baat Karna",
+    "clue": "To speak words aloud with another person.",
+    "example": "Take turns when you talk with your friends.",
+    "tip": "Silent l."
+  },
+  {
+    "word": "LISTEN",
+    "topic": "actions",
+    "emoji": "👂",
+    "urdu": "Sunna",
+    "clue": "To pay close attention with your ears.",
+    "example": "Listen carefully to how the word sounds.",
+    "tip": "Silent t in the middle."
+  },
+  {
+    "word": "LOOK",
+    "topic": "actions",
+    "emoji": "👀",
+    "urdu": "Dekhna",
+    "clue": "To turn your eyes toward something to see it.",
+    "example": "Look both ways before crossing the road.",
+    "tip": "Has double o."
+  },
+  {
+    "word": "WATCH",
+    "topic": "actions",
+    "emoji": "📺",
+    "urdu": "Ghaur se Dekhna",
+    "clue": "To look steadily at something moving or happening.",
+    "example": "Let us watch the colorful butterflies fly.",
+    "tip": "Starts with w."
+  },
+  {
+    "word": "SEE",
+    "topic": "actions",
+    "emoji": "👁️",
+    "urdu": "Nazar Aana",
+    "clue": "To notice something using your eyes.",
+    "example": "I can see a bright rainbow outside!",
+    "tip": "Has double e."
+  },
+  {
+    "word": "HEAR",
+    "topic": "actions",
+    "emoji": "🎧",
+    "urdu": "Awaaz Sunna",
+    "clue": "To notice a sound through your ears.",
+    "example": "Can you hear the little birds singing?",
+    "tip": "H + ear."
+  },
+  {
+    "word": "SMELL",
+    "topic": "actions",
+    "emoji": "👃",
+    "urdu": "Soonghna",
+    "clue": "To notice a scent through your nose.",
+    "example": "Stop and smell the sweet pink flowers.",
+    "tip": "Has double l."
+  },
+  {
+    "word": "TASTE",
+    "topic": "actions",
+    "emoji": "😋",
+    "urdu": "Chakhna",
+    "clue": "To notice flavor with your tongue when eating.",
+    "example": "Taste this sweet ripe mango slice.",
+    "tip": "Starts with ta."
+  },
+  {
+    "word": "TOUCH",
+    "topic": "actions",
+    "emoji": "🤚",
+    "urdu": "Chhoona",
+    "clue": "To feel something gently with your fingers or hand.",
+    "example": "Never touch a hot stove in the kitchen.",
+    "tip": "Starts with tou."
+  },
+  {
+    "word": "OPEN",
+    "topic": "actions",
+    "emoji": "📂",
+    "urdu": "Kholna",
+    "clue": "To move a door, lid, or book so it is not shut.",
+    "example": "Please open the window for fresh air.",
+    "tip": "Two syllables: o-pen."
+  },
+  {
+    "word": "CLOSE",
+    "topic": "actions",
+    "emoji": "🚪",
+    "urdu": "Band Karna",
+    "clue": "To shut a door, book, or container.",
+    "example": "Remember to close the fridge door gently.",
+    "tip": "Starts with cl."
+  },
+  {
+    "word": "PUSH",
+    "topic": "actions",
+    "emoji": "✋",
+    "urdu": "Dhakka Dena",
+    "clue": "To press against something to move it forward.",
+    "example": "Push the shopping cart slowly down the aisle.",
+    "tip": "Ends with sh."
+  },
+  {
+    "word": "PULL",
+    "topic": "actions",
+    "emoji": "🪢",
+    "urdu": "Kheenchna",
+    "clue": "To tug something closer toward yourself.",
+    "example": "Pull the red wagon gently behind you.",
+    "tip": "Has double l."
+  },
+  {
+    "word": "LIFT",
+    "topic": "actions",
+    "emoji": "🏋️",
+    "urdu": "Uthana",
+    "clue": "To raise something up off the floor or table.",
+    "example": "Help me lift this heavy box of books.",
+    "tip": "Rhymes with gift."
+  },
+  {
+    "word": "DROP",
+    "topic": "actions",
+    "emoji": "⬇️",
+    "urdu": "Girana",
+    "clue": "To let something fall down from your hands.",
+    "example": "Be careful not to drop the glass cup.",
+    "tip": "Starts with dr."
+  },
+  {
+    "word": "CATCH",
+    "topic": "actions",
+    "emoji": "🧤",
+    "urdu": "Pakadna",
+    "clue": "To grab something moving through the air.",
+    "example": "Put both hands out to catch the soft ball.",
+    "tip": "Ends with tch."
+  },
+  {
+    "word": "THROW",
+    "topic": "actions",
+    "emoji": "⚾",
+    "urdu": "Phenkna",
+    "clue": "To toss something through the air with your arm.",
+    "example": "Throw the paper ball into the recycling bin.",
+    "tip": "Starts with thr."
+  },
+  {
+    "word": "KICK",
+    "topic": "actions",
+    "emoji": "🦵",
+    "urdu": "Laat Marna",
+    "clue": "To strike a ball forward with your foot.",
+    "example": "Kick the soccer ball gently toward the goal.",
+    "tip": "Ends with ck."
+  },
+  {
+    "word": "HIT",
+    "topic": "actions",
+    "emoji": "🏏",
+    "urdu": "Marna / Takrana",
+    "clue": "To tap or strike a ball with a bat or hand.",
+    "example": "Use the wooden bat to hit the tennis ball.",
+    "tip": "Rhymes with sit."
+  },
+  {
+    "word": "WASH",
+    "topic": "actions",
+    "emoji": "🧼",
+    "urdu": "Dhona",
+    "clue": "To clean something using water and soap.",
+    "example": "Wash your fruits well before eating them.",
+    "tip": "Ends with sh."
+  },
+  {
+    "word": "DRY",
+    "topic": "actions",
+    "emoji": "🌬️",
+    "urdu": "Sukhana",
+    "clue": "To wipe away water until no wetness remains.",
+    "example": "Use a towel to dry the clean plates.",
+    "tip": "Rhymes with fly."
+  },
+  {
+    "word": "FOLD",
+    "topic": "actions",
+    "emoji": "👕",
+    "urdu": "Teh Karna",
+    "clue": "To bend paper or clothes neatly into halves.",
+    "example": "Help fold the clean laundry after school.",
+    "tip": "Rhymes with gold."
+  },
+  {
+    "word": "BAKE",
+    "topic": "actions",
+    "emoji": "🥐",
+    "urdu": "Bake Karna",
+    "clue": "To cook bread, cookies, or cake inside a warm oven.",
+    "example": "We bake chocolate cookies on weekends.",
+    "tip": "Rhymes with cake."
+  },
+  {
+    "word": "CUT",
+    "topic": "actions",
+    "emoji": "✂️",
+    "urdu": "Kaatna",
+    "clue": "To divide paper or fruit into pieces.",
+    "example": "Adults cut fresh carrots for the soup.",
+    "tip": "Rhymes with nut."
+  },
+  {
+    "word": "POUR",
+    "topic": "actions",
+    "emoji": "🫗",
+    "urdu": "Undelna",
+    "clue": "To tip a jug so water or milk flows into a cup.",
+    "example": "Pour cold milk carefully into your bowl.",
+    "tip": "Starts with p."
+  },
+  {
+    "word": "MIX",
+    "topic": "actions",
+    "emoji": "🥣",
+    "urdu": "Milana",
+    "clue": "To stir two or more things together until blended.",
+    "example": "Mix yellow and blue paint to make green.",
+    "tip": "Three letters: m-i-x."
+  },
+  {
+    "word": "WAIT",
+    "topic": "actions",
+    "emoji": "⏳",
+    "urdu": "Intizar Karna",
+    "clue": "To stay patiently until your turn or time comes.",
+    "example": "Wait calmly in line for the water fountain.",
+    "tip": "Has ai in the middle."
+  },
+  {
+    "word": "START",
+    "topic": "actions",
+    "emoji": "▶️",
+    "urdu": "Shuru Karna",
+    "clue": "To begin doing an activity or game.",
+    "example": "Let us start our reading round now!",
+    "tip": "Starts with st."
+  },
+  {
+    "word": "STOP",
+    "topic": "actions",
+    "emoji": "🛑",
+    "urdu": "Rukna",
+    "clue": "To finish moving or wait at a red light.",
+    "example": "Always stop at the red traffic light.",
+    "tip": "Rhymes with top."
+  },
+  {
+    "word": "HAND",
+    "topic": "body",
+    "emoji": "✋",
+    "urdu": "Haath",
+    "clue": "The end of your arm with five fingers for holding things.",
+    "example": "Raise your hand when you know the word.",
+    "tip": "Rhymes with sand."
+  },
+  {
+    "word": "EYE",
+    "topic": "body",
+    "emoji": "👁️",
+    "urdu": "Aankh",
+    "clue": "The part of your face that lets you see.",
+    "example": "Keep your eye on the bouncing ball.",
+    "tip": "E-y-e."
+  },
+  {
+    "word": "EAR",
+    "topic": "body",
+    "emoji": "👂",
+    "urdu": "Kaan",
+    "clue": "The part on the side of your head that hears sounds.",
+    "example": "Listen closely with your ear.",
+    "tip": "Inside hear."
+  },
+  {
+    "word": "NOSE",
+    "topic": "body",
+    "emoji": "👃",
+    "urdu": "Naak",
+    "clue": "The part of your face that smells scents and breathes.",
+    "example": "Smell the fresh jasmine with your nose.",
+    "tip": "Rhymes with rose."
+  },
+  {
+    "word": "MOUTH",
+    "topic": "body",
+    "emoji": "👄",
+    "urdu": "Munh",
+    "clue": "The opening in your face used to eat and speak.",
+    "example": "Cover your mouth politely when you sneeze.",
+    "tip": "Ends with th."
+  },
+  {
+    "word": "HEART",
+    "topic": "body",
+    "emoji": "❤️",
+    "urdu": "Dil",
+    "clue": "The muscle inside your chest that pumps blood.",
+    "example": "Your heart beats faster when you run.",
+    "tip": "Has ear inside."
+  },
+  {
+    "word": "FOOT",
+    "topic": "body",
+    "emoji": "🦶",
+    "urdu": "Paon",
+    "clue": "The bottom part of your leg that stands on the ground.",
+    "example": "Put your right foot inside the shoe.",
+    "tip": "Has double o."
+  },
+  {
+    "word": "HAIR",
+    "topic": "body",
+    "emoji": "💇",
+    "urdu": "Baal",
+    "clue": "The soft strands growing on top of your head.",
+    "example": "Brush your hair neatly before school.",
+    "tip": "Rhymes with chair."
+  },
+  {
+    "word": "FACE",
+    "topic": "body",
+    "emoji": "🙂",
+    "urdu": "Chehra",
+    "clue": "The front of your head with eyes, nose, and mouth.",
+    "example": "Wash your face with cool fresh water.",
+    "tip": "Rhymes with race."
+  },
+  {
+    "word": "TEETH",
+    "topic": "body",
+    "emoji": "🦷",
+    "urdu": "Daant",
+    "clue": "The hard white row in your mouth for chewing food.",
+    "example": "Brush your teeth morning and bedtime.",
+    "tip": "Has double e."
+  },
+  {
+    "word": "HEAD",
+    "topic": "body",
+    "emoji": "🗣️",
+    "urdu": "Sar",
+    "clue": "The top part of your body that holds your brain.",
+    "example": "Wear a safety helmet on your head when biking.",
+    "tip": "Rhymes with bread."
+  },
+  {
+    "word": "NECK",
+    "topic": "body",
+    "emoji": "🧣",
+    "urdu": "Gardan",
+    "clue": "The part of your body joining your head to your shoulders.",
+    "example": "Wrap a warm scarf around your neck.",
+    "tip": "Ends with ck."
+  },
+  {
+    "word": "SHOULDER",
+    "topic": "body",
+    "emoji": "🤷",
+    "urdu": "Kandha",
+    "clue": "The joint between your neck and upper arm.",
+    "example": "Carry your backpack strap over your shoulder.",
+    "tip": "Starts with sh."
+  },
+  {
+    "word": "ARM",
+    "topic": "body",
+    "emoji": "💪",
+    "urdu": "Bazu",
+    "clue": "The limb connecting your shoulder to your hand.",
+    "example": "Stretch your arm up high to reach.",
+    "tip": "Three letters: a-r-m."
+  },
+  {
+    "word": "ELBOW",
+    "topic": "body",
+    "emoji": "💪",
+    "urdu": "Kohni",
+    "clue": "The middle joint where your arm bends.",
+    "example": "Bend your elbow to wave hello.",
+    "tip": "El + bow."
+  },
+  {
+    "word": "WRIST",
+    "topic": "body",
+    "emoji": "⌚",
+    "urdu": "Kalai",
+    "clue": "The narrow joint between your forearm and hand.",
+    "example": "Wear your little watch around your wrist.",
+    "tip": "Silent w at the start."
+  },
+  {
+    "word": "FINGER",
+    "topic": "body",
+    "emoji": "☝️",
+    "urdu": "Ungli",
+    "clue": "One of the five movable parts at the end of your hand.",
+    "example": "Point with your finger to the picture.",
+    "tip": "Fin + ger."
+  },
+  {
+    "word": "THUMB",
+    "topic": "body",
+    "emoji": "👍",
+    "urdu": "Angootha",
+    "clue": "The short thick finger on the side of your hand.",
+    "example": "Give a thumbs up with your thumb for good work!",
+    "tip": "Silent b at the end."
+  },
+  {
+    "word": "NAIL",
+    "topic": "body",
+    "emoji": "💅",
+    "urdu": "Nakhun",
+    "clue": "The smooth hard cover at the tip of each finger.",
+    "example": "Keep every nail clean and trimmed neatly.",
+    "tip": "Rhymes with tail."
+  },
+  {
+    "word": "CHEST",
+    "topic": "body",
+    "emoji": "🫁",
+    "urdu": "Seena",
+    "clue": "The front upper part of your body between neck and tummy.",
+    "example": "Take a deep breath into your chest.",
+    "tip": "Starts with ch."
+  },
+  {
+    "word": "BACK",
+    "topic": "body",
+    "emoji": "🧍",
+    "urdu": "Peeth / Kamar",
+    "clue": "The rear part of your body from neck to waist.",
+    "example": "Sit with a straight back while reading.",
+    "tip": "Ends with ck."
+  },
+  {
+    "word": "STOMACH",
+    "topic": "body",
+    "emoji": "🍽️",
+    "urdu": "Pait",
+    "clue": "The belly inside where digested food goes.",
+    "example": "Healthy food fills your stomach with energy.",
+    "tip": "Starts with stom."
+  },
+  {
+    "word": "WAIST",
+    "topic": "body",
+    "emoji": "👖",
+    "urdu": "Kamar",
+    "clue": "The narrow middle part of your body above the hips.",
+    "example": "Fasten the belt around your waist.",
+    "tip": "Sounds like waste."
+  },
+  {
+    "word": "LEG",
+    "topic": "body",
+    "emoji": "🦵",
+    "urdu": "Taang",
+    "clue": "One of the two limbs you stand and walk on.",
+    "example": "Stretch each leg before you start running.",
+    "tip": "Rhymes with egg."
+  },
+  {
+    "word": "KNEE",
+    "topic": "body",
+    "emoji": "🦵",
+    "urdu": "Ghutna",
+    "clue": "The middle joint where your leg bends.",
+    "example": "Wear knee pads when skating so you protect your knee.",
+    "tip": "Silent k at the start."
+  },
+  {
+    "word": "ANKLE",
+    "topic": "body",
+    "emoji": "🧦",
+    "urdu": "Takhna",
+    "clue": "The joint connecting your lower leg to your foot.",
+    "example": "Pull your sock up above your ankle.",
+    "tip": "Starts with ank."
+  },
+  {
+    "word": "TOE",
+    "topic": "body",
+    "emoji": "🦶",
+    "urdu": "Paon ki Ungli",
+    "clue": "One of the five small parts at the front of your foot.",
+    "example": "Wiggle your big toe inside your warm sock.",
+    "tip": "Rhymes with go."
+  },
+  {
+    "word": "SKIN",
+    "topic": "body",
+    "emoji": "🤲",
+    "urdu": "Jild / Skin",
+    "clue": "The soft outer covering over your whole body.",
+    "example": "Sunscreen protects your skin on sunny days.",
+    "tip": "Starts with sk."
+  },
+  {
+    "word": "BONE",
+    "topic": "body",
+    "emoji": "🦴",
+    "urdu": "Haddi",
+    "clue": "A hard white part inside your body that supports you.",
+    "example": "Milk helps every bone grow strong.",
+    "tip": "Rhymes with cone."
+  },
+  {
+    "word": "BLOOD",
+    "topic": "body",
+    "emoji": "🩸",
+    "urdu": "Khoon",
+    "clue": "The red liquid flowing inside veins to carry oxygen.",
+    "example": "A tiny bandage covers a scratch so blood stops.",
+    "tip": "Has double o."
+  },
+  {
+    "word": "BRAIN",
+    "topic": "body",
+    "emoji": "🧠",
+    "urdu": "Dimagh",
+    "clue": "The organ inside your head that thinks, remembers, and learns.",
+    "example": "Reading stories keeps your brain sharp!",
+    "tip": "Starts with br."
+  },
+  {
+    "word": "TONGUE",
+    "topic": "body",
+    "emoji": "👅",
+    "urdu": "Zaban",
+    "clue": "The soft muscle in your mouth that helps you taste and talk.",
+    "example": "Your tongue tastes sweet honey and sour lemon.",
+    "tip": "Starts with ton."
+  },
+  {
+    "word": "LIP",
+    "topic": "body",
+    "emoji": "👄",
+    "urdu": "Honth",
+    "clue": "The soft edge around the opening of your mouth.",
+    "example": "Put balm on a dry lip in winter.",
+    "tip": "Rhymes with sip."
+  },
+  {
+    "word": "CHEEK",
+    "topic": "body",
+    "emoji": "😊",
+    "urdu": "Gaal",
+    "clue": "The soft side of your face below each eye.",
+    "example": "Grandma gave a gentle kiss on my cheek.",
+    "tip": "Has double e."
+  },
+  {
+    "word": "CHIN",
+    "topic": "body",
+    "emoji": "🙂",
+    "urdu": "Thodi",
+    "clue": "The bottom front part of your face below your mouth.",
+    "example": "Rest your chin on your hand while thinking.",
+    "tip": "Rhymes with win."
+  },
+  {
+    "word": "BROW",
+    "topic": "body",
+    "emoji": "🤨",
+    "urdu": "Bhaven / Peshani",
+    "clue": "The line of hair above each eye, or your forehead.",
+    "example": "Wipe cool sweat off your brow after running.",
+    "tip": "Rhymes with now."
+  },
+  {
+    "word": "VOICE",
+    "topic": "body",
+    "emoji": "🎙️",
+    "urdu": "Awaaz",
+    "clue": "The sound you make when you speak or sing.",
+    "example": "Use a polite, friendly voice with classmates.",
+    "tip": "Starts with v."
+  },
+  {
+    "word": "BREATH",
+    "topic": "body",
+    "emoji": "💨",
+    "urdu": "Saans",
+    "clue": "The air you pull into and blow out of your lungs.",
+    "example": "Take one calm deep breath before answering.",
+    "tip": "Ends with th."
+  },
+  {
+    "word": "TEAR",
+    "topic": "body",
+    "emoji": "💧",
+    "urdu": "Aansoo",
+    "clue": "A tiny drop of salty water from your eye when crying.",
+    "example": "Wipe away that tear and let us smile.",
+    "tip": "Starts with t."
+  },
+  {
+    "word": "SWEAT",
+    "topic": "body",
+    "emoji": "💦",
+    "urdu": "Paseena",
+    "clue": "Cool moisture on your skin when you work or play hard.",
+    "example": "Drink water when you sweat in hot weather.",
+    "tip": "Starts with sw."
+  },
+  {
+    "word": "SLEEPY",
+    "topic": "body",
+    "emoji": "🥱",
+    "urdu": "Neend Aana",
+    "clue": "Feeling ready to close your eyes and take a nap.",
+    "example": "Yawning means your body feels sleepy.",
+    "tip": "Sleep + y."
+  },
+  {
+    "word": "HUNGRY",
+    "topic": "body",
+    "emoji": "😋",
+    "urdu": "Bhooka",
+    "clue": "Wanting something good to eat because your tummy is empty.",
+    "example": "I feel hungry right after soccer practice.",
+    "tip": "Starts with hun."
+  },
+  {
+    "word": "THIRSTY",
+    "topic": "body",
+    "emoji": "🥤",
+    "urdu": "Pyasa",
+    "clue": "Wanting a cool drink of water.",
+    "example": "Playtime in the sun makes children thirsty.",
+    "tip": "Starts with th."
+  },
+  {
+    "word": "HEALTHY",
+    "topic": "body",
+    "emoji": "🥗",
+    "urdu": "Sehatmand",
+    "clue": "Feeling strong, active, and free from sickness.",
+    "example": "Fruits and sleep keep our bodies healthy.",
+    "tip": "Health + y."
+  },
+  {
+    "word": "STRONG",
+    "topic": "body",
+    "emoji": "💪",
+    "urdu": "Mazboot",
+    "clue": "Having plenty of power and energy in your muscles.",
+    "example": "Exercise every day to grow strong.",
+    "tip": "Starts with str."
+  },
+  {
+    "word": "TIRED",
+    "topic": "body",
+    "emoji": "😮‍💨",
+    "urdu": "Thaka Hua",
+    "clue": "Needing rest after lots of running or studying.",
+    "example": "Sit down and rest whenever you feel tired.",
+    "tip": "Starts with ti."
+  },
+  {
+    "word": "HAPPY",
+    "topic": "body",
+    "emoji": "😄",
+    "urdu": "Khush",
+    "clue": "Feeling cheerful, joyful, and full of smiles.",
+    "example": "Sunny mornings make me feel very happy!",
+    "tip": "Has double p."
+  },
+  {
+    "word": "BRAVE",
+    "topic": "body",
+    "emoji": "🦁",
+    "urdu": "Bahadur",
+    "clue": "Ready to try something new without letting fear stop you.",
+    "example": "Be brave and read the new word aloud!",
+    "tip": "Rhymes with save."
+  },
+  {
+    "word": "KIND",
+    "topic": "body",
+    "emoji": "💖",
+    "urdu": "Meharban",
+    "clue": "Gentle, helpful, and caring toward people and animals.",
+    "example": "Use kind words with everyone around you.",
+    "tip": "Rhymes with find."
+  },
+  {
+    "word": "CALM",
+    "topic": "body",
+    "emoji": "🕊️",
+    "urdu": "Pur-sukoon",
+    "clue": "Peaceful, relaxed, and not rushed or worried.",
+    "example": "Stay calm and take your time with each puzzle.",
+    "tip": "Silent l."
+  },
+  {
+    "word": "APPLE",
+    "topic": "food",
+    "emoji": "🍎",
+    "urdu": "Seb",
+    "clue": "A sweet crunchy fruit that is red, green, or yellow.",
+    "example": "I pack a crisp red apple for lunch.",
+    "tip": "Has double p."
+  },
+  {
+    "word": "BANANA",
+    "topic": "food",
+    "emoji": "🍌",
+    "urdu": "Kela",
+    "clue": "A long yellow fruit that you peel before eating.",
+    "example": "Monkeys love to eat a ripe yellow banana.",
+    "tip": "Three a letters."
+  },
+  {
+    "word": "BREAD",
+    "topic": "food",
+    "emoji": "🍞",
+    "urdu": "Double Roti",
+    "clue": "A warm baked food used for sandwiches and toast.",
+    "example": "Dad slices fresh bread for morning toast.",
+    "tip": "Starts with br."
+  },
+  {
+    "word": "MILK",
+    "topic": "food",
+    "emoji": "🥛",
+    "urdu": "Doodh",
+    "clue": "A creamy white drink that keeps bones strong.",
+    "example": "I pour a cold glass of milk with cookies.",
+    "tip": "Ends with lk."
+  },
+  {
+    "word": "WATER",
+    "topic": "food",
+    "emoji": "💧",
+    "urdu": "Paani",
+    "clue": "The clear fresh liquid we drink every day.",
+    "example": "Always carry a bottle of clean water.",
+    "tip": "Wa + ter."
+  },
+  {
+    "word": "RICE",
+    "topic": "food",
+    "emoji": "🍚",
+    "urdu": "Chawal",
+    "clue": "Tiny white or brown grains cooked in warm meals.",
+    "example": "We ate steamed rice and vegetables for dinner.",
+    "tip": "Rhymes with nice."
+  },
+  {
+    "word": "EGG",
+    "topic": "food",
+    "emoji": "🥚",
+    "urdu": "Anda",
+    "clue": "An oval breakfast food inside a white or brown shell.",
+    "example": "Mom cooked a soft egg for breakfast.",
+    "tip": "Ends with double g."
+  },
+  {
+    "word": "ORANGE",
+    "topic": "food",
+    "emoji": "🍊",
+    "urdu": "Malta / Narangi",
+    "clue": "A juicy round citrus fruit named after its color.",
+    "example": "We squeeze fresh orange juice every morning.",
+    "tip": "Starts with O."
+  },
+  {
+    "word": "PLATE",
+    "topic": "food",
+    "emoji": "🍽️",
+    "urdu": "Plate / Thali",
+    "clue": "A flat round dish that holds your meal.",
+    "example": "Put the warm pancakes on your plate.",
+    "tip": "Rhymes with late."
+  },
+  {
+    "word": "CAKE",
+    "topic": "food",
+    "emoji": "🎂",
+    "urdu": "Cake",
+    "clue": "A sweet baked dessert often shared on birthdays.",
+    "example": "Everyone sang before cutting the birthday cake.",
+    "tip": "Rhymes with bake."
+  },
+  {
+    "word": "MANGO",
+    "topic": "food",
+    "emoji": "🥭",
+    "urdu": "Aam",
+    "clue": "A sweet golden tropical fruit loved in summer.",
+    "example": "Juicy yellow mango slices taste wonderful!",
+    "tip": "Man + go."
+  },
+  {
+    "word": "GRAPE",
+    "topic": "food",
+    "emoji": "🍇",
+    "urdu": "Angoor",
+    "clue": "A small round purple or green fruit growing in bunches.",
+    "example": "Each sweet grape pops when you bite it.",
+    "tip": "Starts with gr."
+  },
+  {
+    "word": "PEAR",
+    "topic": "food",
+    "emoji": "🍐",
+    "urdu": "Nashpati",
+    "clue": "A sweet green fruit shaped like a little bell.",
+    "example": "She took a bite of a juicy green pear.",
+    "tip": "Rhymes with bear."
+  },
+  {
+    "word": "MELON",
+    "topic": "food",
+    "emoji": "🍈",
+    "urdu": "Kharbooja",
+    "clue": "A large sweet juicy fruit with smooth or netted skin.",
+    "example": "Cold melon slices taste refreshing in July.",
+    "tip": "Mel + on."
+  },
+  {
+    "word": "BERRY",
+    "topic": "food",
+    "emoji": "🫐",
+    "urdu": "Berry",
+    "clue": "A tiny juicy fruit like a strawberry or blueberry.",
+    "example": "Add one sweet berry on top of the yogurt.",
+    "tip": "Has double r."
+  },
+  {
+    "word": "PEACH",
+    "topic": "food",
+    "emoji": "🍑",
+    "urdu": "Aadu",
+    "clue": "A soft fuzzy orange-pink fruit with sweet juice.",
+    "example": "Bite gently into a ripe summer peach.",
+    "tip": "Starts with p."
+  },
+  {
+    "word": "PLUM",
+    "topic": "food",
+    "emoji": "🍑",
+    "urdu": "Aloo Bukhara",
+    "clue": "A smooth purple or red fruit with a pit inside.",
+    "example": "This dark purple plum is sweet and soft.",
+    "tip": "Starts with pl."
+  },
+  {
+    "word": "LEMON",
+    "topic": "food",
+    "emoji": "🍋",
+    "urdu": "Leemu",
+    "clue": "A bright yellow sour fruit used for lemonade.",
+    "example": "Squeeze fresh lemon into cool water with honey.",
+    "tip": "Lem + on."
+  },
+  {
+    "word": "CHERRY",
+    "topic": "food",
+    "emoji": "🍒",
+    "urdu": "Cherry",
+    "clue": "A tiny bright red fruit that grows in pairs.",
+    "example": "A sweet red cherry sat on top of the ice cream.",
+    "tip": "Has double r."
+  },
+  {
+    "word": "COCONUT",
+    "topic": "food",
+    "emoji": "🥥",
+    "urdu": "Nariyal",
+    "clue": "A big brown shell fruit with sweet water inside.",
+    "example": "We sipped fresh coconut water on the beach.",
+    "tip": "Coco + nut."
+  },
+  {
+    "word": "CARROT",
+    "topic": "food",
+    "emoji": "🥕",
+    "urdu": "Gajar",
+    "clue": "A crunchy orange vegetable that grows underground.",
+    "example": "Rabbits love eating a fresh orange carrot.",
+    "tip": "Has double r."
+  },
+  {
+    "word": "POTATO",
+    "topic": "food",
+    "emoji": "🥔",
+    "urdu": "Aloo",
+    "clue": "A brown-skinned vegetable used to mash, boil, or bake.",
+    "example": "Mom baked a warm potato for dinner.",
+    "tip": "Po + ta + to."
+  },
+  {
+    "word": "TOMATO",
+    "topic": "food",
+    "emoji": "🍅",
+    "urdu": "Tamatar",
+    "clue": "A shiny red juicy vegetable used in salads and sauces.",
+    "example": "Slice a ripe red tomato for your sandwich.",
+    "tip": "Rhymes with potato."
+  },
+  {
+    "word": "ONION",
+    "topic": "food",
+    "emoji": "🧅",
+    "urdu": "Pyaz",
+    "clue": "A layered bulb vegetable used for cooking tasty food.",
+    "example": "Chopped onion makes warm soup smell delicious.",
+    "tip": "Starts with on."
+  },
+  {
+    "word": "PEAS",
+    "topic": "food",
+    "emoji": "🫛",
+    "urdu": "Matar",
+    "clue": "Tiny round green seeds growing inside a pod.",
+    "example": "Sweet green peas rolled across the plate.",
+    "tip": "Sounds like P + s."
+  },
+  {
+    "word": "CORN",
+    "topic": "food",
+    "emoji": "🌽",
+    "urdu": "Makki / Bhutta",
+    "clue": "Sweet yellow kernels growing on a cob.",
+    "example": "We grilled sweet yellow corn at the picnic.",
+    "tip": "Rhymes with horn."
+  },
+  {
+    "word": "BEANS",
+    "topic": "food",
+    "emoji": "🫘",
+    "urdu": "Phaliyan / Lobia",
+    "clue": "Healthy seeds or green pods cooked in stews and rice.",
+    "example": "Warm beans give us energy to play.",
+    "tip": "Has ea in the middle."
+  },
+  {
+    "word": "CABBAGE",
+    "topic": "food",
+    "emoji": "🥬",
+    "urdu": "Band Gobhi",
+    "clue": "A round leafy green vegetable used in salads.",
+    "example": "Shred crisp cabbage for a fresh slaw.",
+    "tip": "Has double b."
+  },
+  {
+    "word": "SPINACH",
+    "topic": "food",
+    "emoji": "🥬",
+    "urdu": "Palak",
+    "clue": "Dark green leaves packed with healthy vitamins.",
+    "example": "Eating green spinach helps kids grow strong.",
+    "tip": "Starts with sp."
+  },
+  {
+    "word": "GARLIC",
+    "topic": "food",
+    "emoji": "🧄",
+    "urdu": "Lehsan",
+    "clue": "A small white bulb with strong flavor used in cooking.",
+    "example": "A pinch of garlic makes pasta sauce tasty.",
+    "tip": "Gar + lic."
+  },
+  {
+    "word": "BUTTER",
+    "topic": "food",
+    "emoji": "🧈",
+    "urdu": "Makkhan",
+    "clue": "A creamy yellow spread made from milk.",
+    "example": "Spread soft butter on warm morning toast.",
+    "tip": "Has double t."
+  },
+  {
+    "word": "CHEESE",
+    "topic": "food",
+    "emoji": "🧀",
+    "urdu": "Paneer / Cheese",
+    "clue": "A tasty yellow or white food made from milk.",
+    "example": "Put a slice of cheese inside your sandwich.",
+    "tip": "Has double e."
+  },
+  {
+    "word": "YOGURT",
+    "topic": "food",
+    "emoji": "🥣",
+    "urdu": "Dahi",
+    "clue": "A cool, smooth, creamy dairy food eaten with a spoon.",
+    "example": "Cool yogurt with fruit makes a healthy snack.",
+    "tip": "Starts with yo."
+  },
+  {
+    "word": "HONEY",
+    "topic": "food",
+    "emoji": "🍯",
+    "urdu": "Shahad",
+    "clue": "A golden sweet liquid made by busy bees.",
+    "example": "Drizzle sweet honey over warm oatmeal.",
+    "tip": "Starts with h."
+  },
+  {
+    "word": "SUGAR",
+    "topic": "food",
+    "emoji": "🍬",
+    "urdu": "Cheeni",
+    "clue": "Tiny sweet white crystals used in baking.",
+    "example": "Add just a tiny spoon of sugar to the lemonade.",
+    "tip": "Starts with su."
+  },
+  {
+    "word": "SALT",
+    "topic": "food",
+    "emoji": "🧂",
+    "urdu": "Namak",
+    "clue": "A tiny white seasoning that brings out flavor in food.",
+    "example": "Sprinkle a pinch of salt into the vegetable soup.",
+    "tip": "Starts with sa."
+  },
+  {
+    "word": "JAM",
+    "topic": "food",
+    "emoji": "🍓",
+    "urdu": "Murabba / Jam",
+    "clue": "A sweet fruit spread put on bread and toast.",
+    "example": "Strawberry jam tastes great on warm bread.",
+    "tip": "Rhymes with ham."
+  },
+  {
+    "word": "SOUP",
+    "topic": "food",
+    "emoji": "🍲",
+    "urdu": "Shorba / Soup",
+    "clue": "A warm liquid meal made with vegetables or broth.",
+    "example": "Sip warm chicken soup on a rainy day.",
+    "tip": "Starts with s."
+  },
+  {
+    "word": "SALAD",
+    "topic": "food",
+    "emoji": "🥗",
+    "urdu": "Salad",
+    "clue": "A fresh bowl of crisp raw vegetables or fruit.",
+    "example": "We tossed a colorful salad with lettuce and tomato.",
+    "tip": "Sal + ad."
+  },
+  {
+    "word": "PASTA",
+    "topic": "food",
+    "emoji": "🍝",
+    "urdu": "Pasta",
+    "clue": "Noodles shaped into spirals, tubes, or ribbons.",
+    "example": "Kids love warm pasta with tomato sauce.",
+    "tip": "Pas + ta."
+  },
+  {
+    "word": "PIZZA",
+    "topic": "food",
+    "emoji": "🍕",
+    "urdu": "Pizza",
+    "clue": "Baked flat bread topped with sauce and melted cheese.",
+    "example": "We shared a hot cheese pizza on Friday.",
+    "tip": "Has double z."
+  },
+  {
+    "word": "SANDWICH",
+    "topic": "food",
+    "emoji": "🥪",
+    "urdu": "Sandwich",
+    "clue": "Filling tucked neatly between two slices of bread.",
+    "example": "Pack a cheese sandwich in your lunchbox.",
+    "tip": "Sand + wich."
+  },
+  {
+    "word": "COOKIE",
+    "topic": "food",
+    "emoji": "🍪",
+    "urdu": "Cookie / Biscuit",
+    "clue": "A small sweet baked circle treat.",
+    "example": "Have one crunchy cookie with your glass of milk.",
+    "tip": "Has double o."
+  },
+  {
+    "word": "BISCUIT",
+    "topic": "food",
+    "emoji": "🍘",
+    "urdu": "Biscuit",
+    "clue": "A crisp baked snack eaten with morning tea.",
+    "example": "Dip a crisp biscuit into warm tea.",
+    "tip": "Silent u after g/c."
+  },
+  {
+    "word": "JUICE",
+    "topic": "food",
+    "emoji": "🧃",
+    "urdu": "Juice / Ras",
+    "clue": "Sweet natural drink squeezed from fresh fruit.",
+    "example": "Drink a cold glass of fresh apple juice.",
+    "tip": "Starts with j."
+  },
+  {
+    "word": "TEA",
+    "topic": "food",
+    "emoji": "🍵",
+    "urdu": "Chai",
+    "clue": "A warm drink made by steeping leaves in hot water.",
+    "example": "Grandpa enjoys a warm cup of morning tea.",
+    "tip": "Sounds like letter T."
+  },
+  {
+    "word": "COFFEE",
+    "topic": "food",
+    "emoji": "☕",
+    "urdu": "Coffee",
+    "clue": "A dark roasted warm drink enjoyed by grown-ups.",
+    "example": "Dad drinks one hot cup of coffee at breakfast.",
+    "tip": "Double f, double e."
+  },
+  {
+    "word": "BOWL",
+    "topic": "food",
+    "emoji": "🥣",
+    "urdu": "Pyala / Bowl",
+    "clue": "A deep round dish used for soup, rice, or cereal.",
+    "example": "Fill the blue bowl with oatmeal and berries.",
+    "tip": "Starts with b."
+  },
+  {
+    "word": "FORK",
+    "topic": "food",
+    "emoji": "🍴",
+    "urdu": "Kanta / Fork",
+    "clue": "A utensil with prongs used to pick up food.",
+    "example": "Use your fork neatly to eat pasta.",
+    "tip": "Rhymes with cork."
+  },
+  {
+    "word": "KNIFE",
+    "topic": "food",
+    "emoji": "🔪",
+    "urdu": "Chhuri",
+    "clue": "A kitchen tool used carefully by grown-ups to slice food.",
+    "example": "Ask an adult to use the butter knife safely.",
+    "tip": "Silent k at start."
+  },
+  {
+    "word": "CAT",
+    "topic": "animals",
+    "emoji": "🐱",
+    "urdu": "Billi",
+    "clue": "A small furry pet that purrs and says meow.",
+    "example": "The happy cat naps on a warm rug.",
+    "tip": "Rhymes with hat."
+  },
+  {
+    "word": "DOG",
+    "topic": "animals",
+    "emoji": "🐶",
+    "urdu": "Kutta",
+    "clue": "A loyal pet that wags its tail and barks.",
+    "example": "My dog likes to fetch the red ball.",
+    "tip": "Starts with D."
+  },
+  {
+    "word": "BIRD",
+    "topic": "animals",
+    "emoji": "🐦",
+    "urdu": "Parinda",
+    "clue": "An animal with feathers and wings that flies.",
+    "example": "A blue bird sings in the tall tree.",
+    "tip": "Has ir in middle."
+  },
+  {
+    "word": "FISH",
+    "topic": "animals",
+    "emoji": "🐟",
+    "urdu": "Machhli",
+    "clue": "An animal with fins and scales that swims underwater.",
+    "example": "Three silver fish swim in the clear stream.",
+    "tip": "Ends with sh."
+  },
+  {
+    "word": "DUCK",
+    "topic": "animals",
+    "emoji": "🦆",
+    "urdu": "Batakh",
+    "clue": "A water bird that paddles and says quack.",
+    "example": "The yellow duck splashes in the pond.",
+    "tip": "Ends with ck."
+  },
+  {
+    "word": "FROG",
+    "topic": "animals",
+    "emoji": "🐸",
+    "urdu": "Mendak",
+    "clue": "A small green jumper that lives near water.",
+    "example": "A green frog hops onto a lily pad.",
+    "tip": "Starts with fr."
+  },
+  {
+    "word": "LION",
+    "topic": "animals",
+    "emoji": "🦁",
+    "urdu": "Sher",
+    "clue": "A big wild cat with a golden mane that roars.",
+    "example": "The lion rests under the shady tree.",
+    "tip": "L-i-o-n."
+  },
+  {
+    "word": "COW",
+    "topic": "animals",
+    "emoji": "🐄",
+    "urdu": "Gaaye",
+    "clue": "A gentle farm animal that gives us fresh milk.",
+    "example": "The spotted cow grazes in the green field.",
+    "tip": "Rhymes with how."
+  },
+  {
+    "word": "HORSE",
+    "topic": "animals",
+    "emoji": "🐴",
+    "urdu": "Ghoda",
+    "clue": "A strong fast animal with a flowing mane.",
+    "example": "The brown horse gallops across the meadow.",
+    "tip": "Starts with h."
+  },
+  {
+    "word": "RABBIT",
+    "topic": "animals",
+    "emoji": "🐇",
+    "urdu": "Khargosh",
+    "clue": "A soft hopping animal with two long ears.",
+    "example": "A white rabbit nibbled on a crunchy carrot.",
+    "tip": "Has double b."
+  },
+  {
+    "word": "GOAT",
+    "topic": "animals",
+    "emoji": "🐐",
+    "urdu": "Bakri",
+    "clue": "A sure-footed farm animal with short horns.",
+    "example": "The little goat climbed up the grassy hill.",
+    "tip": "Rhymes with boat."
+  },
+  {
+    "word": "SHEEP",
+    "topic": "animals",
+    "emoji": "🐑",
+    "urdu": "Bhed",
+    "clue": "A woolly farm animal that says baa.",
+    "example": "Fluffy white sheep rest together in the field.",
+    "tip": "Has double e."
+  },
+  {
+    "word": "HEN",
+    "topic": "animals",
+    "emoji": "🐔",
+    "urdu": "Murghi",
+    "clue": "A farm bird that lays eggs every morning.",
+    "example": "The brown hen sat on her cozy nest.",
+    "tip": "Rhymes with pen."
+  },
+  {
+    "word": "ROOSTER",
+    "topic": "animals",
+    "emoji": "🐓",
+    "urdu": "Murgha",
+    "clue": "A male farm bird that crows at sunrise.",
+    "example": "The rooster wakes the farm early each morning.",
+    "tip": "Has double o."
+  },
+  {
+    "word": "CHICK",
+    "topic": "animals",
+    "emoji": "🐥",
+    "urdu": "Chooza",
+    "clue": "A tiny fluffy yellow baby bird.",
+    "example": "A soft little chick cheeped beside the hen.",
+    "tip": "Starts with ch."
+  },
+  {
+    "word": "PIG",
+    "topic": "animals",
+    "emoji": "🐷",
+    "urdu": "Suwar",
+    "clue": "A pink farm animal with a curly tail.",
+    "example": "The mud-loving pig rolled in the farmyard.",
+    "tip": "Rhymes with big."
+  },
+  {
+    "word": "DONKEY",
+    "topic": "animals",
+    "emoji": "🫏",
+    "urdu": "Gadha",
+    "clue": "A sturdy farm animal with long ears that carries loads.",
+    "example": "The patient donkey carried baskets up the path.",
+    "tip": "Don + key."
+  },
+  {
+    "word": "CAMEL",
+    "topic": "animals",
+    "emoji": "🐪",
+    "urdu": "Oont",
+    "clue": "A tall desert animal with a hump on its back.",
+    "example": "The camel walked calmly across the golden sand.",
+    "tip": "Cam + el."
+  },
+  {
+    "word": "DEER",
+    "topic": "animals",
+    "emoji": "🦌",
+    "urdu": "Hiran",
+    "clue": "A graceful forest animal with fast slender legs.",
+    "example": "A shy spotted deer drank from the stream.",
+    "tip": "Has double e."
+  },
+  {
+    "word": "BEAR",
+    "topic": "animals",
+    "emoji": "🐻",
+    "urdu": "Reechh / Bhalu",
+    "clue": "A big furry woodland animal that loves berries and honey.",
+    "example": "The brown bear walked slowly through the woods.",
+    "tip": "Rhymes with pear."
+  },
+  {
+    "word": "WOLF",
+    "topic": "animals",
+    "emoji": "🐺",
+    "urdu": "Bhediya",
+    "clue": "A wild gray dog-like animal that howls at night.",
+    "example": "A lone wolf howled toward the silver moon.",
+    "tip": "Starts with w."
+  },
+  {
+    "word": "FOX",
+    "topic": "animals",
+    "emoji": "🦊",
+    "urdu": "Lomdi",
+    "clue": "A clever reddish animal with a bushy tail.",
+    "example": "The quick red fox leaped over the log.",
+    "tip": "Rhymes with box."
+  },
+  {
+    "word": "TIGER",
+    "topic": "animals",
+    "emoji": "🐯",
+    "urdu": "Cheetah / Tiger",
+    "clue": "A large orange wild cat with dark black stripes.",
+    "example": "The striped tiger walked quietly through tall grass.",
+    "tip": "Ti + ger."
+  },
+  {
+    "word": "ELEPHANT",
+    "topic": "animals",
+    "emoji": "🐘",
+    "urdu": "Haathi",
+    "clue": "The largest land animal with a long trunk and big ears.",
+    "example": "The friendly elephant sprayed cool water with its trunk.",
+    "tip": "Ph sounds like f."
+  },
+  {
+    "word": "MONKEY",
+    "topic": "animals",
+    "emoji": "🐒",
+    "urdu": "Bandar",
+    "clue": "A playful climbing animal with a long tail.",
+    "example": "A cheeky monkey swung between tree branches.",
+    "tip": "Mon + key."
+  },
+  {
+    "word": "GIRAFFE",
+    "topic": "animals",
+    "emoji": "🦒",
+    "urdu": "Zirafa",
+    "clue": "The tallest animal with a very long spotted neck.",
+    "example": "The giraffe ate green leaves at the top of the tree.",
+    "tip": "Has double f."
+  },
+  {
+    "word": "ZEBRA",
+    "topic": "animals",
+    "emoji": "🦓",
+    "urdu": "Zebra",
+    "clue": "A wild African horse covered in black and white stripes.",
+    "example": "Every zebra has its own special stripe pattern.",
+    "tip": "Starts with Z."
+  },
+  {
+    "word": "KANGAROO",
+    "topic": "animals",
+    "emoji": "🦘",
+    "urdu": "Kangaroo",
+    "clue": "An Australian animal that hops and carries babies in a pouch.",
+    "example": "The kangaroo leaped high across the dry bush.",
+    "tip": "Ends with double o."
+  },
+  {
+    "word": "PANDA",
+    "topic": "animals",
+    "emoji": "🐼",
+    "urdu": "Panda",
+    "clue": "A gentle black-and-white bear that loves eating bamboo.",
+    "example": "The giant panda munched green bamboo leaves.",
+    "tip": "Pan + da."
+  },
+  {
+    "word": "KOALA",
+    "topic": "animals",
+    "emoji": "🐨",
+    "urdu": "Koala",
+    "clue": "A soft gray tree-dweller from Australia.",
+    "example": "A sleepy koala hugged the eucalyptus branch.",
+    "tip": "Ko + a + la."
+  },
+  {
+    "word": "EAGLE",
+    "topic": "animals",
+    "emoji": "🦅",
+    "urdu": "Uqaab / Baaz",
+    "clue": "A large strong bird that soars high in the sky.",
+    "example": "The golden eagle glided above the mountains.",
+    "tip": "Starts with ea."
+  },
+  {
+    "word": "OWL",
+    "topic": "animals",
+    "emoji": "🦉",
+    "urdu": "Ullu",
+    "clue": "A wise night bird with large round eyes.",
+    "example": "The little brown owl perched on an oak branch.",
+    "tip": "Three letters: o-w-l."
+  },
+  {
+    "word": "PARROT",
+    "topic": "animals",
+    "emoji": "🦜",
+    "urdu": "Tota",
+    "clue": "A bright colorful bird that can copy spoken words.",
+    "example": "The green parrot repeated hello cheerfully!",
+    "tip": "Has double r."
+  },
+  {
+    "word": "CROW",
+    "topic": "animals",
+    "emoji": "🐦‍⬛",
+    "urdu": "Kauwa",
+    "clue": "A smart shiny black bird that says caw.",
+    "example": "A black crow perched on the wooden fence.",
+    "tip": "Rhymes with grow."
+  },
+  {
+    "word": "PIGEON",
+    "topic": "animals",
+    "emoji": "🕊️",
+    "urdu": "Kabootar",
+    "clue": "A gentle gray or white city bird.",
+    "example": "A white pigeon fluttered across the sunny park.",
+    "tip": "Starts with pi."
+  },
+  {
+    "word": "SWAN",
+    "topic": "animals",
+    "emoji": "🦢",
+    "urdu": "Hans",
+    "clue": "A graceful white water bird with a long curved neck.",
+    "example": "The white swan glided silently over the lake.",
+    "tip": "Starts with sw."
+  },
+  {
+    "word": "TURTLE",
+    "topic": "animals",
+    "emoji": "🐢",
+    "urdu": "Kachhua",
+    "clue": "A slow reptile that carries a hard shell on its back.",
+    "example": "The little green turtle crawled slowly to the pond.",
+    "tip": "Tur + tle."
+  },
+  {
+    "word": "SNAKE",
+    "topic": "animals",
+    "emoji": "🐍",
+    "urdu": "Saanp",
+    "clue": "A long legless reptile that slithers smoothly.",
+    "example": "A harmless green snake slid through the garden grass.",
+    "tip": "Rhymes with cake."
+  },
+  {
+    "word": "LIZARD",
+    "topic": "animals",
+    "emoji": "🦎",
+    "urdu": "Chhipkali",
+    "clue": "A small four-legged reptile that warms in the sun.",
+    "example": "A tiny brown lizard rested on a warm rock.",
+    "tip": "Liz + ard."
+  },
+  {
+    "word": "WHALE",
+    "topic": "animals",
+    "emoji": "🐳",
+    "urdu": "Whale Machhli",
+    "clue": "The biggest ocean animal that breathes air at the surface.",
+    "example": "A huge blue whale splashed its giant tail.",
+    "tip": "Starts with wh."
+  },
+  {
+    "word": "DOLPHIN",
+    "topic": "animals",
+    "emoji": "🐬",
+    "urdu": "Dolphin",
+    "clue": "A smart playful sea animal that leaps over waves.",
+    "example": "The friendly dolphin jumped happily above the sea.",
+    "tip": "Ph sounds like f."
+  },
+  {
+    "word": "SHARK",
+    "topic": "animals",
+    "emoji": "🦈",
+    "urdu": "Shark",
+    "clue": "A fast ocean fish with sharp fins.",
+    "example": "A gray shark swam swiftly through deep water.",
+    "tip": "Rhymes with park."
+  },
+  {
+    "word": "CRAB",
+    "topic": "animals",
+    "emoji": "🦀",
+    "urdu": "Kekda",
+    "clue": "A sea animal with a shell and two claws that walks sideways.",
+    "example": "A red crab scuttled across the wet beach sand.",
+    "tip": "Starts with cr."
+  },
+  {
+    "word": "OCTOPUS",
+    "topic": "animals",
+    "emoji": "🐙",
+    "urdu": "Octopus",
+    "clue": "A clever sea creature with eight soft arms.",
+    "example": "The octopus waved all eight arms underwater.",
+    "tip": "Octo means eight."
+  },
+  {
+    "word": "BEE",
+    "topic": "animals",
+    "emoji": "🐝",
+    "urdu": "Shahad ki Makkhi",
+    "clue": "A buzzing yellow-and-black insect that makes sweet honey.",
+    "example": "A busy bee landed gently on the flower.",
+    "tip": "Has double e."
+  },
+  {
+    "word": "ANT",
+    "topic": "animals",
+    "emoji": "🐜",
+    "urdu": "Cheenti",
+    "clue": "A tiny hard-working insect that carries crumbs.",
+    "example": "One tiny ant carried a crumb back home.",
+    "tip": "Three letters: a-n-t."
+  },
+  {
+    "word": "BUTTERFLY",
+    "topic": "animals",
+    "emoji": "🦋",
+    "urdu": "Titli",
+    "clue": "An insect with two colorful patterned wings.",
+    "example": "A bright orange butterfly fluttered over the roses.",
+    "tip": "Butter + fly."
+  },
+  {
+    "word": "SPIDER",
+    "topic": "animals",
+    "emoji": "🕷️",
+    "urdu": "Makdi",
+    "clue": "An eight-legged creature that spins delicate silk webs.",
+    "example": "A tiny spider wove a shiny web on the bush.",
+    "tip": "Spi + der."
+  },
+  {
+    "word": "MOUSE",
+    "topic": "animals",
+    "emoji": "🐭",
+    "urdu": "Chooha",
+    "clue": "A tiny furry rodent with a long thin tail.",
+    "example": "The quiet little mouse nibbled a piece of cheese.",
+    "tip": "Rhymes with house."
+  },
+  {
+    "word": "SQUIRREL",
+    "topic": "animals",
+    "emoji": "🐿️",
+    "urdu": "Gulehri",
+    "clue": "A small furry tree animal with a big bushy tail.",
+    "example": "A brown squirrel hid acorns near the oak tree.",
+    "tip": "Has double r."
+  },
+  {
+    "word": "SUN",
+    "topic": "nature",
+    "emoji": "☀️",
+    "urdu": "Suraj",
+    "clue": "The bright golden star that lights up daytime.",
+    "example": "The warm sun shines brightly above the hills.",
+    "tip": "Rhymes with fun."
+  },
+  {
+    "word": "MOON",
+    "topic": "nature",
+    "emoji": "🌙",
+    "urdu": "Chaand",
+    "clue": "The glowing circle or crescent visible in the night sky.",
+    "example": "The silver moon glows softly in the dark.",
+    "tip": "Has double o."
+  },
+  {
+    "word": "TREE",
+    "topic": "nature",
+    "emoji": "🌳",
+    "urdu": "Darakht",
+    "clue": "A tall woody plant with branches and green leaves.",
+    "example": "Squirrels climb up the shady oak tree.",
+    "tip": "Ends with double e."
+  },
+  {
+    "word": "CLOUD",
+    "topic": "nature",
+    "emoji": "☁️",
+    "urdu": "Baadal",
+    "clue": "A fluffy white puff floating high in the sky.",
+    "example": "That fluffy cloud looks just like a little sheep.",
+    "tip": "Starts with cl."
+  },
+  {
+    "word": "RAIN",
+    "topic": "nature",
+    "emoji": "🌧️",
+    "urdu": "Baarish",
+    "clue": "Drops of fresh water falling from the sky.",
+    "example": "Spring flowers drink up the gentle rain.",
+    "tip": "Rhymes with train."
+  },
+  {
+    "word": "FLOWER",
+    "topic": "nature",
+    "emoji": "🌸",
+    "urdu": "Phool",
+    "clue": "A colorful blooming plant that smells sweet.",
+    "example": "A busy bee visited the bright pink flower.",
+    "tip": "Flow + er."
+  },
+  {
+    "word": "RIVER",
+    "topic": "nature",
+    "emoji": "🏞️",
+    "urdu": "Darya / Nadi",
+    "clue": "A long flowing stream of fresh water.",
+    "example": "Small wooden boats float down the calm river.",
+    "tip": "Riv + er."
+  },
+  {
+    "word": "MORNING",
+    "topic": "nature",
+    "emoji": "🌅",
+    "urdu": "Subah",
+    "clue": "The fresh early part of the day when the sun rises.",
+    "example": "Good morning! Time to get ready for school.",
+    "tip": "Morn + ing."
+  },
+  {
+    "word": "NIGHT",
+    "topic": "nature",
+    "emoji": "🌌",
+    "urdu": "Raat",
+    "clue": "The dark quiet time when stars shine and we sleep.",
+    "example": "Good night! Sweet dreams until sunrise.",
+    "tip": "Silent gh."
+  },
+  {
+    "word": "RAINBOW",
+    "topic": "nature",
+    "emoji": "🌈",
+    "urdu": "Qaus-e-Qazah",
+    "clue": "A bright colorful arc in the sky after sun meets rain.",
+    "example": "We spotted a giant rainbow after the rainstorm.",
+    "tip": "Rain + bow."
+  },
+  {
+    "word": "SKY",
+    "topic": "nature",
+    "emoji": "🌤️",
+    "urdu": "Aasman",
+    "clue": "The wide open blue space above the Earth.",
+    "example": "Look up at the clear blue sky today.",
+    "tip": "Rhymes with fly."
+  },
+  {
+    "word": "STAR",
+    "topic": "nature",
+    "emoji": "⭐",
+    "urdu": "Sitara",
+    "clue": "A tiny bright light twinkling in the night sky.",
+    "example": "Make a wish on the brightest star tonight.",
+    "tip": "Rhymes with car."
+  },
+  {
+    "word": "EARTH",
+    "topic": "nature",
+    "emoji": "🌍",
+    "urdu": "Zameen / Duniya",
+    "clue": "Our green and blue home planet where we all live.",
+    "example": "Let us keep planet Earth clean and green.",
+    "tip": "Starts with ea."
+  },
+  {
+    "word": "WORLD",
+    "topic": "nature",
+    "emoji": "🌐",
+    "urdu": "Duniya",
+    "clue": "The whole Earth and all the people living on it.",
+    "example": "People all around the world love kind stories.",
+    "tip": "Starts with wor."
+  },
+  {
+    "word": "LAND",
+    "topic": "nature",
+    "emoji": "🏞️",
+    "urdu": "Zameen",
+    "clue": "Dry ground outside the oceans and seas.",
+    "example": "Sailors cheered when they finally spotted dry land.",
+    "tip": "Rhymes with hand."
+  },
+  {
+    "word": "HILL",
+    "topic": "nature",
+    "emoji": "⛰️",
+    "urdu": "Pahadi",
+    "clue": "A raised grassy slope smaller than a mountain.",
+    "example": "We walked slowly up the green hill.",
+    "tip": "Ends with double l."
+  },
+  {
+    "word": "MOUNTAIN",
+    "topic": "nature",
+    "emoji": "🏔️",
+    "urdu": "Pahad",
+    "clue": "A very tall rocky peak reaching high toward the clouds.",
+    "example": "White snow covered the top of the tall mountain.",
+    "tip": "Moun + tain."
+  },
+  {
+    "word": "VALLEY",
+    "topic": "nature",
+    "emoji": "🏞️",
+    "urdu": "Wadi",
+    "clue": "Low green land resting between two hills or mountains.",
+    "example": "A clear stream ran through the quiet valley.",
+    "tip": "Ends with ey."
+  },
+  {
+    "word": "FOREST",
+    "topic": "nature",
+    "emoji": "🌲",
+    "urdu": "Jangal",
+    "clue": "A large area filled closely with tall trees.",
+    "example": "Deer and owls live peacefully in the green forest.",
+    "tip": "For + est."
+  },
+  {
+    "word": "JUNGLE",
+    "topic": "nature",
+    "emoji": "🌴",
+    "urdu": "Ghana Jangal",
+    "clue": "A thick warm forest with vines and bright birds.",
+    "example": "Colorful parrots live high in the tropical jungle.",
+    "tip": "Jun + gle."
+  },
+  {
+    "word": "DESERT",
+    "topic": "nature",
+    "emoji": "🏜️",
+    "urdu": "Sehra / Registan",
+    "clue": "A very dry sandy land with little rain.",
+    "example": "Camels travel easily across the hot desert.",
+    "tip": "Des + ert."
+  },
+  {
+    "word": "BEACH",
+    "topic": "nature",
+    "emoji": "🏖️",
+    "urdu": "Samandar ka Kinara",
+    "clue": "Warm sandy ground right beside the ocean waves.",
+    "example": "Children built a sandcastle on the sunny beach.",
+    "tip": "Rhymes with peach."
+  },
+  {
+    "word": "ISLAND",
+    "topic": "nature",
+    "emoji": "🏝️",
+    "urdu": "Jazeera",
+    "clue": "A piece of land surrounded completely by water.",
+    "example": "A tiny green island sat in the middle of the lake.",
+    "tip": "Silent s."
+  },
+  {
+    "word": "OCEAN",
+    "topic": "nature",
+    "emoji": "🌊",
+    "urdu": "Samandar",
+    "clue": "A huge deep body of salty water covering much of Earth.",
+    "example": "Whales swim through the deep blue ocean.",
+    "tip": "O + cean."
+  },
+  {
+    "word": "SEA",
+    "topic": "nature",
+    "emoji": "🌊",
+    "urdu": "Bahr / Samandar",
+    "clue": "Salty blue water smaller than an ocean.",
+    "example": "Bright sailboats floated across the calm sea.",
+    "tip": "Sounds like see."
+  },
+  {
+    "word": "LAKE",
+    "topic": "nature",
+    "emoji": "🏞️",
+    "urdu": "Jheel",
+    "clue": "A large calm body of fresh water surrounded by land.",
+    "example": "Ducks paddled smoothly across the quiet lake.",
+    "tip": "Rhymes with cake."
+  },
+  {
+    "word": "POND",
+    "topic": "nature",
+    "emoji": "🐸",
+    "urdu": "Talab",
+    "clue": "A small pool of still water where frogs and fish live.",
+    "example": "Green frogs sat on pads in the garden pond.",
+    "tip": "Starts with p."
+  },
+  {
+    "word": "STREAM",
+    "topic": "nature",
+    "emoji": "💧",
+    "urdu": "Nadi / Chashma",
+    "clue": "A small narrow flow of clear running water.",
+    "example": "Cool water trickled over pebbles in the stream.",
+    "tip": "Starts with str."
+  },
+  {
+    "word": "WATERFALL",
+    "topic": "nature",
+    "emoji": "💦",
+    "urdu": "Aabshar",
+    "clue": "A steep drop where river water tumbles down rocks.",
+    "example": "We heard the rushing sound of the tall waterfall.",
+    "tip": "Water + fall."
+  },
+  {
+    "word": "WAVE",
+    "topic": "nature",
+    "emoji": "🌊",
+    "urdu": "Lehar",
+    "clue": "A curling ridge of water rolling onto the shore.",
+    "example": "A gentle ocean wave washed over our toes.",
+    "tip": "Rhymes with save."
+  },
+  {
+    "word": "WIND",
+    "topic": "nature",
+    "emoji": "🌬️",
+    "urdu": "Hawa",
+    "clue": "Moving air that makes tree leaves sway.",
+    "example": "The strong wind lifted our colorful kite high.",
+    "tip": "Starts with w."
+  },
+  {
+    "word": "BREEZE",
+    "topic": "nature",
+    "emoji": "🍃",
+    "urdu": "Thandi Hawa",
+    "clue": "A soft, gentle, pleasant movement of cool air.",
+    "example": "A cool evening breeze felt nice on the porch.",
+    "tip": "Has double e."
+  },
+  {
+    "word": "STORM",
+    "topic": "nature",
+    "emoji": "⛈️",
+    "urdu": "Toofan",
+    "clue": "Heavy rain and strong wind blowing together.",
+    "example": "Stay safely inside during a loud summer storm.",
+    "tip": "Starts with st."
+  },
+  {
+    "word": "THUNDER",
+    "topic": "nature",
+    "emoji": "🌩️",
+    "urdu": "Garaj",
+    "clue": "The loud rumbling sound heard in the sky after lightning.",
+    "example": "We heard distant thunder boom during the rain.",
+    "tip": "Thun + der."
+  },
+  {
+    "word": "LIGHTNING",
+    "topic": "nature",
+    "emoji": "⚡",
+    "urdu": "Bijli",
+    "clue": "A sudden bright flash of light in a storm sky.",
+    "example": "A bright bolt of lightning lit up the dark clouds.",
+    "tip": "Starts with light."
+  },
+  {
+    "word": "SNOW",
+    "topic": "nature",
+    "emoji": "❄️",
+    "urdu": "Barf",
+    "clue": "Soft white ice flakes falling gently in winter.",
+    "example": "Soft white snow covered the park benches.",
+    "tip": "Rhymes with grow."
+  },
+  {
+    "word": "ICE",
+    "topic": "nature",
+    "emoji": "🧊",
+    "urdu": "Barf",
+    "clue": "Frozen water that feels hard and very cold.",
+    "example": "Put two cubes of ice in the lemonade.",
+    "tip": "Three letters: i-c-e."
+  },
+  {
+    "word": "FOG",
+    "topic": "nature",
+    "emoji": "🌫️",
+    "urdu": "Dhund",
+    "clue": "A thick low cloud near the ground that makes it misty.",
+    "example": "Morning fog covered the quiet green meadow.",
+    "tip": "Rhymes with frog."
+  },
+  {
+    "word": "HEAT",
+    "topic": "nature",
+    "emoji": "🔥",
+    "urdu": "Garmi",
+    "clue": "Warmth coming from the sun or a fire.",
+    "example": "Drink cool water during the afternoon heat.",
+    "tip": "Rhymes with seat."
+  },
+  {
+    "word": "SHADE",
+    "topic": "nature",
+    "emoji": "🌳",
+    "urdu": "Saaya",
+    "clue": "A cool dark spot sheltered from bright sunlight.",
+    "example": "Sit in the cool shade under the big tree.",
+    "tip": "Starts with sh."
+  },
+  {
+    "word": "LEAF",
+    "topic": "nature",
+    "emoji": "🍃",
+    "urdu": "Patta",
+    "clue": "A flat green part growing on a plant branch.",
+    "example": "A red autumn leaf floated softly to the ground.",
+    "tip": "Has ea."
+  },
+  {
+    "word": "BRANCH",
+    "topic": "nature",
+    "emoji": "🌿",
+    "urdu": "Shakh",
+    "clue": "A woody arm growing out from a tree trunk.",
+    "example": "Two little birds rested on the oak branch.",
+    "tip": "Starts with br."
+  },
+  {
+    "word": "ROOT",
+    "topic": "nature",
+    "emoji": "🌱",
+    "urdu": "Jad",
+    "clue": "The underground part of a plant that drinks water.",
+    "example": "Every tall tree starts with a strong root.",
+    "tip": "Has double o."
+  },
+  {
+    "word": "SEED",
+    "topic": "nature",
+    "emoji": "🌰",
+    "urdu": "Beej",
+    "clue": "A tiny hard speck that grows into a new plant.",
+    "example": "Plant a sunflower seed in moist garden soil.",
+    "tip": "Has double e."
+  },
+  {
+    "word": "GRASS",
+    "topic": "nature",
+    "emoji": "🌾",
+    "urdu": "Ghaas",
+    "clue": "Short green blades covering lawns and fields.",
+    "example": "Take off your shoes to feel the cool green grass.",
+    "tip": "Ends with double s."
+  },
+  {
+    "word": "BUSH",
+    "topic": "nature",
+    "emoji": "🌳",
+    "urdu": "Jhadi",
+    "clue": "A short leafy wooden plant smaller than a tree.",
+    "example": "Pretty red roses bloomed on the garden bush.",
+    "tip": "Starts with b."
+  },
+  {
+    "word": "ROCK",
+    "topic": "nature",
+    "emoji": "🪨",
+    "urdu": "Chatan / Patthar",
+    "clue": "A hard solid stone resting on the ground.",
+    "example": "A small lizard warmed up on a flat rock.",
+    "tip": "Rhymes with clock."
+  },
+  {
+    "word": "STONE",
+    "topic": "nature",
+    "emoji": "🪨",
+    "urdu": "Patthar",
+    "clue": "A small hard piece of rock.",
+    "example": "Skip a smooth flat stone across the pond.",
+    "tip": "Starts with st."
+  },
+  {
+    "word": "SAND",
+    "topic": "nature",
+    "emoji": "🏖️",
+    "urdu": "Ret",
+    "clue": "Tiny loose grains found on beaches and in deserts.",
+    "example": "Warm yellow sand stuck to our wet feet.",
+    "tip": "Rhymes with hand."
+  },
+  {
+    "word": "MUD",
+    "topic": "nature",
+    "emoji": "🥾",
+    "urdu": "Keechad",
+    "clue": "Soft wet soil mixed with rainwater.",
+    "example": "Wear rain boots so mud stays off your socks.",
+    "tip": "Rhymes with bud."
+  },
+  {
+    "word": "SHIRT",
+    "topic": "clothes",
+    "emoji": "👕",
+    "urdu": "Qameez / Shirt",
+    "clue": "A cloth top with sleeves and buttons worn on your upper body.",
+    "example": "Put on a clean white shirt for school.",
+    "tip": "Starts with sh."
+  },
+  {
+    "word": "PANTS",
+    "topic": "clothes",
+    "emoji": "👖",
+    "urdu": "Patloon / Pants",
+    "clue": "Clothing covering your legs from waist to ankles.",
+    "example": "Wash the grass stains off your play pants.",
+    "tip": "Starts with p."
+  },
+  {
+    "word": "DRESS",
+    "topic": "clothes",
+    "emoji": "👗",
+    "urdu": "Frock / Dress",
+    "clue": "A one-piece outfit worn by girls.",
+    "example": "She wore a bright yellow dress to the party.",
+    "tip": "Ends with double s."
+  },
+  {
+    "word": "SKIRT",
+    "topic": "clothes",
+    "emoji": "👗",
+    "urdu": "Skirt",
+    "clue": "Clothing hanging down from the waist.",
+    "example": "Her blue skirt spun around as she danced.",
+    "tip": "Starts with sk."
+  },
+  {
+    "word": "COAT",
+    "topic": "clothes",
+    "emoji": "🧥",
+    "urdu": "Coat",
+    "clue": "A warm thick outer jacket worn in cold weather.",
+    "example": "Button up your warm coat before going outside.",
+    "tip": "Rhymes with boat."
+  },
+  {
+    "word": "JACKET",
+    "topic": "clothes",
+    "emoji": "🧥",
+    "urdu": "Jacket",
+    "clue": "A short outer top worn over a shirt when chilly.",
+    "example": "Zip up your red jacket in the cool wind.",
+    "tip": "Jack + et."
+  },
+  {
+    "word": "SWEATER",
+    "topic": "clothes",
+    "emoji": "🧶",
+    "urdu": "Sweater",
+    "clue": "A soft knitted warm top worn in winter.",
+    "example": "Grandma knitted a cozy blue wool sweater.",
+    "tip": "Starts with sw."
+  },
+  {
+    "word": "HAT",
+    "topic": "clothes",
+    "emoji": "👒",
+    "urdu": "Topi / Hat",
+    "clue": "A covering worn on your head for shade or warmth.",
+    "example": "Wear a wide sun hat at the beach.",
+    "tip": "Rhymes with cat."
+  },
+  {
+    "word": "CAP",
+    "topic": "clothes",
+    "emoji": "🧢",
+    "urdu": "Cap",
+    "clue": "A soft rounded hat with a visor in front.",
+    "example": "Put on your blue baseball cap in the sun.",
+    "tip": "Rhymes with map."
+  },
+  {
+    "word": "SHOE",
+    "topic": "clothes",
+    "emoji": "👟",
+    "urdu": "Joota",
+    "clue": "A sturdy covering worn on your foot outside.",
+    "example": "Tie the lace neatly on each shoe.",
+    "tip": "Starts with sh."
+  },
+  {
+    "word": "SOCK",
+    "topic": "clothes",
+    "emoji": "🧦",
+    "urdu": "Jurab / Mozza",
+    "clue": "Soft cloth worn inside shoes to keep feet cozy.",
+    "example": "Put a clean sock on before your sneaker.",
+    "tip": "Rhymes with clock."
+  },
+  {
+    "word": "BOOT",
+    "topic": "clothes",
+    "emoji": "🥾",
+    "urdu": "Boot",
+    "clue": "A tall sturdy shoe covering your ankle for rain or snow.",
+    "example": "Step over puddles in your rubber rain boot.",
+    "tip": "Has double o."
+  },
+  {
+    "word": "SANDAL",
+    "topic": "clothes",
+    "emoji": "👡",
+    "urdu": "Chappal / Sandal",
+    "clue": "An open warm-weather shoe with straps.",
+    "example": "Wear an easy sandal to walk on the beach.",
+    "tip": "San + dal."
+  },
+  {
+    "word": "BELT",
+    "topic": "clothes",
+    "emoji": "🥋",
+    "urdu": "Belt",
+    "clue": "A strap worn around the waist to hold pants up.",
+    "example": "Fasten your brown leather belt neatly.",
+    "tip": "Rhymes with felt."
+  },
+  {
+    "word": "TIE",
+    "topic": "clothes",
+    "emoji": "👔",
+    "urdu": "Tie",
+    "clue": "A neat narrow cloth knotted under a shirt collar.",
+    "example": "Dad wore a blue striped tie to the office.",
+    "tip": "Three letters: t-i-e."
+  },
+  {
+    "word": "SCARF",
+    "topic": "clothes",
+    "emoji": "🧣",
+    "urdu": "Mufflar / Scarf",
+    "clue": "A long warm strip of cloth wrapped around the neck.",
+    "example": "Wrap a soft woolen scarf when snow falls.",
+    "tip": "Starts with sc."
+  },
+  {
+    "word": "GLOVE",
+    "topic": "clothes",
+    "emoji": "🧤",
+    "urdu": "Dastana",
+    "clue": "A covering for your hand with spaces for each finger.",
+    "example": "Wear a warm glove on each hand in winter.",
+    "tip": "Rhymes with love."
+  },
+  {
+    "word": "POCKET",
+    "topic": "clothes",
+    "emoji": "👖",
+    "urdu": "Jeb",
+    "clue": "A small sewn pouch in clothes for keys or coins.",
+    "example": "Keep your library card safe in your pocket.",
+    "tip": "Pock + et."
+  },
+  {
+    "word": "BUTTON",
+    "topic": "clothes",
+    "emoji": "🔘",
+    "urdu": "Button",
+    "clue": "A small round fastener sewn onto shirts and coats.",
+    "example": "Sew the loose button firmly back onto the shirt.",
+    "tip": "Has double t."
+  },
+  {
+    "word": "ZIPPER",
+    "topic": "clothes",
+    "emoji": "🤐",
+    "urdu": "Zip",
+    "clue": "Metal or plastic teeth that slide shut on jackets and bags.",
+    "example": "Pull the zipper up gently on your backpack.",
+    "tip": "Has double p."
+  },
+  {
+    "word": "GLASSES",
+    "topic": "clothes",
+    "emoji": "👓",
+    "urdu": "Ainak / Chashma",
+    "clue": "Clear lenses in a frame worn over eyes to see clearly.",
+    "example": "Put on your reading glasses before opening the book.",
+    "tip": "Has double s."
+  },
+  {
+    "word": "MITTEN",
+    "topic": "clothes",
+    "emoji": "🧤",
+    "urdu": "Dastana / Mitten",
+    "clue": "A warm winter hand cover with a cozy space for your thumb.",
+    "example": "Wear a soft woolen mitten on each hand in winter.",
+    "tip": "Has double t."
+  },
+  {
+    "word": "RING",
+    "topic": "clothes",
+    "emoji": "💍",
+    "urdu": "Angoothi",
+    "clue": "A small circular band worn on a finger.",
+    "example": "She wore a tiny silver ring on her finger.",
+    "tip": "Rhymes with sing."
+  },
+  {
+    "word": "CROWN",
+    "topic": "clothes",
+    "emoji": "👑",
+    "urdu": "Taaj",
+    "clue": "A golden headpiece worn by a king or queen in stories.",
+    "example": "The storybook princess wore a shiny gold crown.",
+    "tip": "Starts with cr."
+  },
+  {
+    "word": "RIBBON",
+    "topic": "clothes",
+    "emoji": "🎀",
+    "urdu": "Feeta / Ribbon",
+    "clue": "A pretty narrow strip of cloth tied into a bow.",
+    "example": "Tie a bright pink ribbon around the gift box.",
+    "tip": "Has double b."
+  },
+  {
+    "word": "APRON",
+    "topic": "clothes",
+    "emoji": "🧑‍🍳",
+    "urdu": "Apron",
+    "clue": "A cloth cover worn over clothes to stay clean while cooking.",
+    "example": "Wear an apron when baking cookies in the kitchen.",
+    "tip": "Starts with a."
+  },
+  {
+    "word": "UNIFORM",
+    "topic": "clothes",
+    "emoji": "🎽",
+    "urdu": "Uniform",
+    "clue": "Matching clothes worn by students at the same school.",
+    "example": "Keep your school uniform neat and tidy.",
+    "tip": "Uni + form."
+  },
+  {
+    "word": "PAJAMAS",
+    "topic": "clothes",
+    "emoji": "🛌",
+    "urdu": "Night Suit / Pajamas",
+    "clue": "Soft loose clothes worn for sleeping comfortably.",
+    "example": "Put on clean pajamas after brushing your teeth.",
+    "tip": "Pa + ja + mas."
+  },
+  {
+    "word": "SLIPPER",
+    "topic": "clothes",
+    "emoji": "🩴",
+    "urdu": "Ghar ki Chappal",
+    "clue": "A soft comfortable indoor shoe for home floors.",
+    "example": "Slide your foot into a warm fuzzy slipper.",
+    "tip": "Has double p."
+  },
+  {
+    "word": "SHORTS",
+    "topic": "clothes",
+    "emoji": "🩳",
+    "urdu": "Nikkar / Shorts",
+    "clue": "Short pants worn in warm summer weather.",
+    "example": "Wear light cotton shorts when playing soccer.",
+    "tip": "Starts with sh."
+  },
+  {
+    "word": "RED",
+    "topic": "clothes",
+    "emoji": "🟥",
+    "urdu": "Laal / Surkh",
+    "clue": "The bright color of ripe strawberries and fire trucks.",
+    "example": "She painted a big red heart on white paper.",
+    "tip": "R-e-d."
+  },
+  {
+    "word": "BLUE",
+    "topic": "clothes",
+    "emoji": "🟦",
+    "urdu": "Neela",
+    "clue": "The calm color of a clear sky and deep ocean.",
+    "example": "Look at the bright blue sky above us.",
+    "tip": "Rhymes with true."
+  },
+  {
+    "word": "GREEN",
+    "topic": "clothes",
+    "emoji": "🟩",
+    "urdu": "Hara / Sabz",
+    "clue": "The fresh color of spring grass and tree leaves.",
+    "example": "The garden is full of fresh green plants.",
+    "tip": "Has double e."
+  },
+  {
+    "word": "YELLOW",
+    "topic": "clothes",
+    "emoji": "🟨",
+    "urdu": "Peela",
+    "clue": "The cheerful bright color of lemons and sunflowers.",
+    "example": "I drew a bright yellow sun in the corner.",
+    "tip": "Has double l."
+  },
+  {
+    "word": "PURPLE",
+    "topic": "clothes",
+    "emoji": "🟪",
+    "urdu": "Jamni / Baingani",
+    "clue": "The royal color made by mixing red and blue.",
+    "example": "Grapes and violets are a lovely purple shade.",
+    "tip": "Pur + ple."
+  },
+  {
+    "word": "PINK",
+    "topic": "clothes",
+    "emoji": "🩷",
+    "urdu": "Gulabi",
+    "clue": "A soft light color made by mixing red and white.",
+    "example": "A pretty pink rose bloomed by the gate.",
+    "tip": "Rhymes with sink."
+  },
+  {
+    "word": "BROWN",
+    "topic": "clothes",
+    "emoji": "🟫",
+    "urdu": "Bhoora",
+    "clue": "The earthy color of tree bark and chocolate.",
+    "example": "A friendly brown dog wagged its tail.",
+    "tip": "Starts with br."
+  },
+  {
+    "word": "BLACK",
+    "topic": "clothes",
+    "emoji": "⬛",
+    "urdu": "Kaala",
+    "clue": "The darkest color, like the night sky or coal.",
+    "example": "He wore clean black shoes to school.",
+    "tip": "Starts with bl."
+  },
+  {
+    "word": "WHITE",
+    "topic": "clothes",
+    "emoji": "⬜",
+    "urdu": "Safed",
+    "clue": "The bright pure color of snow, milk, and clouds.",
+    "example": "Fluffy white clouds drifted across the sky.",
+    "tip": "Starts with wh."
+  },
+  {
+    "word": "GRAY",
+    "topic": "clothes",
+    "emoji": "🩶",
+    "urdu": "Surmai / Gray",
+    "clue": "A calm neutral color between black and white.",
+    "example": "A soft gray elephant sprayed water.",
+    "tip": "Rhymes with day."
+  },
+  {
+    "word": "GOLD",
+    "topic": "clothes",
+    "emoji": "🪙",
+    "urdu": "Sunehra / Sona",
+    "clue": "A shiny warm yellow metal color.",
+    "example": "You earned a shiny gold star for reading!",
+    "tip": "Rhymes with fold."
+  },
+  {
+    "word": "SILVER",
+    "topic": "clothes",
+    "emoji": "🥈",
+    "urdu": "Chandi",
+    "clue": "A bright shiny light gray metal color.",
+    "example": "The silver moon shone above the river.",
+    "tip": "Sil + ver."
+  },
+  {
+    "word": "CIRCLE",
+    "topic": "clothes",
+    "emoji": "⭕",
+    "urdu": "Gol / Daira",
+    "clue": "A perfectly round shape with zero corners.",
+    "example": "Draw a neat circle around the correct word.",
+    "tip": "Starts with C."
+  },
+  {
+    "word": "SQUARE",
+    "topic": "clothes",
+    "emoji": "🟧",
+    "urdu": "Chaukor / Square",
+    "clue": "A shape with four equal straight sides and corners.",
+    "example": "A window pane often has a square shape.",
+    "tip": "Starts with sq."
+  },
+  {
+    "word": "TRIANGLE",
+    "topic": "clothes",
+    "emoji": "🔺",
+    "urdu": "Tikon / Triangle",
+    "clue": "A shape with three straight sides and three corners.",
+    "example": "A slice of pizza looks like a triangle.",
+    "tip": "Tri means three."
+  },
+  {
+    "word": "RECTANGLE",
+    "topic": "clothes",
+    "emoji": "▬",
+    "urdu": "Mustateel",
+    "clue": "A four-sided shape with two long and two short sides.",
+    "example": "Your classroom door is shaped like a tall rectangle.",
+    "tip": "Rect + angle."
+  },
+  {
+    "word": "OVAL",
+    "topic": "clothes",
+    "emoji": "🥚",
+    "urdu": "Baizvi / Oval",
+    "clue": "A stretched round shape like an egg.",
+    "example": "Draw an oval face before adding eyes and a smile.",
+    "tip": "Starts with O."
+  },
+  {
+    "word": "DIAMOND",
+    "topic": "clothes",
+    "emoji": "🔷",
+    "urdu": "Heera / Diamond",
+    "clue": "A four-sided shape standing on one pointed corner like a kite.",
+    "example": "Our colorful paper kite has a diamond shape.",
+    "tip": "Dia + mond."
+  },
+  {
+    "word": "STRIPES",
+    "topic": "clothes",
+    "emoji": "🦓",
+    "urdu": "Dhariyan",
+    "clue": "Long straight bands of color side by side.",
+    "example": "Tigers and zebras wear neat stripes on their coats.",
+    "tip": "Starts with str."
+  },
+  {
+    "word": "BRIGHT",
+    "topic": "clothes",
+    "emoji": "✨",
+    "urdu": "Chamkeela / Roshan",
+    "clue": "Full of light or vivid cheerful color.",
+    "example": "Wear bright colors so cars see you easily.",
+    "tip": "Silent gh."
+  },
+  {
+    "word": "HOUSE",
+    "topic": "places",
+    "emoji": "🏠",
+    "urdu": "Ghar / Makaan",
+    "clue": "A building where a family lives together.",
+    "example": "Our cozy house has a sunny red front door.",
+    "tip": "Rhymes with mouse."
+  },
+  {
+    "word": "ROOM",
+    "topic": "places",
+    "emoji": "🛋️",
+    "urdu": "Kamra",
+    "clue": "A space inside a building separated by walls.",
+    "example": "Keep your study room tidy and quiet.",
+    "tip": "Has double o."
+  },
+  {
+    "word": "KITCHEN",
+    "topic": "places",
+    "emoji": "🍳",
+    "urdu": "Bawarchikhana / Kitchen",
+    "clue": "The room in a house where food is cooked.",
+    "example": "Delicious smells came from the warm kitchen.",
+    "tip": "Starts with kit."
+  },
+  {
+    "word": "BATHROOM",
+    "topic": "places",
+    "emoji": "🛁",
+    "urdu": "Ghusal-khana",
+    "clue": "The room with a sink, shower, and toilet.",
+    "example": "Brush your teeth in the bathroom every night.",
+    "tip": "Bath + room."
+  },
+  {
+    "word": "BEDROOM",
+    "topic": "places",
+    "emoji": "🛏️",
+    "urdu": "Sone ka Kamra",
+    "clue": "The quiet room where your bed is kept for sleeping.",
+    "example": "Turn off the lamp in your bedroom before sleep.",
+    "tip": "Bed + room."
+  },
+  {
+    "word": "CITY",
+    "topic": "places",
+    "emoji": "🏙️",
+    "urdu": "Shehar",
+    "clue": "A very large busy town with tall buildings and roads.",
+    "example": "Many buses and trains travel across the big city.",
+    "tip": "C sounds like s."
+  },
+  {
+    "word": "TOWN",
+    "topic": "places",
+    "emoji": "🏘️",
+    "urdu": "Qasba / Chhota Shehar",
+    "clue": "A community smaller than a city and bigger than a village.",
+    "example": "Everyone knows the friendly baker in our small town.",
+    "tip": "Rhymes with brown."
+  },
+  {
+    "word": "VILLAGE",
+    "topic": "places",
+    "emoji": "🏡",
+    "urdu": "Gaon",
+    "clue": "A peaceful small group of homes in the countryside.",
+    "example": "Green farms surround my grandparents' village.",
+    "tip": "Has double l."
+  },
+  {
+    "word": "STREET",
+    "topic": "places",
+    "emoji": "🛣️",
+    "urdu": "Gali / Sadak",
+    "clue": "A paved road in a town or city with houses beside it.",
+    "example": "Look both ways before crossing the street.",
+    "tip": "Has double e."
+  },
+  {
+    "word": "ROAD",
+    "topic": "places",
+    "emoji": "🛣️",
+    "urdu": "Sadak",
+    "clue": "A long wide path for cars, bikes, and buses.",
+    "example": "Cars drive carefully down the winding road.",
+    "tip": "Has oa."
+  },
+  {
+    "word": "BRIDGE",
+    "topic": "places",
+    "emoji": "🌉",
+    "urdu": "Pul",
+    "clue": "A strong structure built over a river or road.",
+    "example": "We walked across the wooden bridge over the stream.",
+    "tip": "Ends with dge."
+  },
+  {
+    "word": "PARK",
+    "topic": "places",
+    "emoji": "🌳",
+    "urdu": "Park / Bagh",
+    "clue": "A green outdoor place with swings, benches, and trees.",
+    "example": "Friends played on the slide at the sunny park.",
+    "tip": "Rhymes with dark."
+  },
+  {
+    "word": "PLAYGROUND",
+    "topic": "places",
+    "emoji": "🛝",
+    "urdu": "Khel ka Maidan",
+    "clue": "An outdoor play area with swings, slides, and climbing bars.",
+    "example": "Children laughed together on the school playground.",
+    "tip": "Play + ground."
+  },
+  {
+    "word": "ZOO",
+    "topic": "places",
+    "emoji": "🦁",
+    "urdu": "Chidiya Ghar",
+    "clue": "A park where visitors see animals from around the world.",
+    "example": "We saw giraffes and pandas at the city zoo.",
+    "tip": "Z + double o."
+  },
+  {
+    "word": "FARM",
+    "topic": "places",
+    "emoji": "🚜",
+    "urdu": "Khet / Farm",
+    "clue": "Land where crops are grown and cows or hens are raised.",
+    "example": "Fresh milk and eggs come from a clean farm.",
+    "tip": "Starts with f."
+  },
+  {
+    "word": "MARKET",
+    "topic": "places",
+    "emoji": "🛒",
+    "urdu": "Bazaar / Market",
+    "clue": "A lively place where fresh fruit, clothes, and goods are sold.",
+    "example": "We bought sweet mangoes at the morning market.",
+    "tip": "Mar + ket."
+  },
+  {
+    "word": "SHOP",
+    "topic": "places",
+    "emoji": "🏪",
+    "urdu": "Dukaan",
+    "clue": "A small store where you buy everyday items.",
+    "example": "Visit the corner shop to buy fresh bread.",
+    "tip": "Starts with sh."
+  },
+  {
+    "word": "STORE",
+    "topic": "places",
+    "emoji": "🏬",
+    "urdu": "Store / Dukaan",
+    "clue": "A place that sells food, books, or supplies.",
+    "example": "Mom bought pencils from the school supply store.",
+    "tip": "Rhymes with door."
+  },
+  {
+    "word": "BANK",
+    "topic": "places",
+    "emoji": "🏦",
+    "urdu": "Bank",
+    "clue": "A safe building where people keep and save money.",
+    "example": "Put your saved coins in a jar before visiting a bank.",
+    "tip": "Rhymes with tank."
+  },
+  {
+    "word": "HOSPITAL",
+    "topic": "places",
+    "emoji": "🏥",
+    "urdu": "Haspatal",
+    "clue": "A large building where doctors and nurses care for sick people.",
+    "example": "The ambulance drove gently to the clean hospital.",
+    "tip": "Hos + pi + tal."
+  },
+  {
+    "word": "CLINIC",
+    "topic": "places",
+    "emoji": "🩺",
+    "urdu": "Clinic",
+    "clue": "A small neighborhood health center where a doctor checks you.",
+    "example": "We visited the dental clinic for a checkup.",
+    "tip": "Starts with cl."
+  },
+  {
+    "word": "STATION",
+    "topic": "places",
+    "emoji": "🚉",
+    "urdu": "Station",
+    "clue": "A stop where trains or buses pick up passengers.",
+    "example": "Wait calmly on the platform at the train station.",
+    "tip": "Ends with tion."
+  },
+  {
+    "word": "AIRPORT",
+    "topic": "places",
+    "emoji": "✈️",
+    "urdu": "Hawai Adda / Airport",
+    "clue": "The place where airplanes land and take off.",
+    "example": "We waved at the planes from the airport window.",
+    "tip": "Air + port."
+  },
+  {
+    "word": "HARBOR",
+    "topic": "places",
+    "emoji": "⚓",
+    "urdu": "Bandargah",
+    "clue": "Sheltered water beside land where ships and boats park safely.",
+    "example": "Fishing boats returned gently to the quiet harbor.",
+    "tip": "Har + bor."
+  },
+  {
+    "word": "HOTEL",
+    "topic": "places",
+    "emoji": "🏨",
+    "urdu": "Hotel",
+    "clue": "A building where travelers rent clean rooms to sleep.",
+    "example": "Our family stayed at a cozy hotel near the lake.",
+    "tip": "Ho + tel."
+  },
+  {
+    "word": "CAFE",
+    "topic": "places",
+    "emoji": "☕",
+    "urdu": "Cafe",
+    "clue": "A small cheerful place serving warm drinks and snacks.",
+    "example": "We stopped at a quiet cafe for juice and cake.",
+    "tip": "Two syllables: ca-fe."
+  },
+  {
+    "word": "BAKERY",
+    "topic": "places",
+    "emoji": "🥐",
+    "urdu": "Bakery",
+    "clue": "A warm shop that bakes and sells fresh bread and cakes.",
+    "example": "The bakery smelled like sweet vanilla and fresh bread.",
+    "tip": "Bake + ry."
+  },
+  {
+    "word": "MUSEUM",
+    "topic": "places",
+    "emoji": "🏛️",
+    "urdu": "Ajaib Ghar / Museum",
+    "clue": "A building displaying old treasures, art, and dinosaur bones.",
+    "example": "Our class saw giant fossils at the science museum.",
+    "tip": "Mu + se + um."
+  },
+  {
+    "word": "MOSQUE",
+    "topic": "places",
+    "emoji": "🕌",
+    "urdu": "Masjid",
+    "clue": "A peaceful place of worship with domes and minarets.",
+    "example": "People gather quietly at the mosque to pray.",
+    "tip": "Starts with mos."
+  },
+  {
+    "word": "TEMPLE",
+    "topic": "places",
+    "emoji": "🛕",
+    "urdu": "Mandir / Temple",
+    "clue": "A quiet sacred building where people pray.",
+    "example": "Visitors took off their shoes outside the temple.",
+    "tip": "Tem + ple."
+  },
+  {
+    "word": "CHURCH",
+    "topic": "places",
+    "emoji": "⛪",
+    "urdu": "Girja Ghar / Church",
+    "clue": "A peaceful building where Christians gather to pray.",
+    "example": "Bells rang softly from the neighborhood church.",
+    "tip": "Starts and ends with ch."
+  },
+  {
+    "word": "OFFICE",
+    "topic": "places",
+    "emoji": "🏢",
+    "urdu": "Daftar / Office",
+    "clue": "A building or room where people work at desks.",
+    "example": "My aunt works on a computer in her office.",
+    "tip": "Has double f."
+  },
+  {
+    "word": "FACTORY",
+    "topic": "places",
+    "emoji": "🏭",
+    "urdu": "Karkhana / Factory",
+    "clue": "A large building where workers and machines make goods.",
+    "example": "Workers at the toy factory painted wooden trains.",
+    "tip": "Fac + tory."
+  },
+  {
+    "word": "CAR",
+    "topic": "places",
+    "emoji": "🚗",
+    "urdu": "Gaadi / Car",
+    "clue": "A four-wheeled vehicle that carries a family on roads.",
+    "example": "Buckle your seatbelt safely inside the car.",
+    "tip": "Rhymes with star."
+  },
+  {
+    "word": "BUS",
+    "topic": "places",
+    "emoji": "🚌",
+    "urdu": "Bus",
+    "clue": "A large vehicle that carries many students or travelers.",
+    "example": "Wait calmly at the stop for the yellow school bus.",
+    "tip": "Three letters: b-u-s."
+  },
+  {
+    "word": "TRAIN",
+    "topic": "places",
+    "emoji": "🚆",
+    "urdu": "Rail Gaadi / Train",
+    "clue": "Long linked cars rolling smoothly along steel tracks.",
+    "example": "The fast blue train whistled past the green fields.",
+    "tip": "Rhymes with rain."
+  },
+  {
+    "word": "PLANE",
+    "topic": "places",
+    "emoji": "✈️",
+    "urdu": "Hawai Jahaz / Plane",
+    "clue": "An aircraft with wings that flies high above clouds.",
+    "example": "Our silver plane soared smoothly above white clouds.",
+    "tip": "Starts with pl."
+  },
+  {
+    "word": "BOAT",
+    "topic": "places",
+    "emoji": "⛵",
+    "urdu": "Kashti / Boat",
+    "clue": "A small vessel that floats on rivers and lakes.",
+    "example": "Row the wooden boat gently across the calm pond.",
+    "tip": "Rhymes with coat."
+  },
+  {
+    "word": "SHIP",
+    "topic": "places",
+    "emoji": "🚢",
+    "urdu": "Samandari Jahaz / Ship",
+    "clue": "A very large vessel that crosses deep oceans.",
+    "example": "The giant cargo ship sailed out of the harbor.",
+    "tip": "Starts with sh."
+  },
+  {
+    "word": "BIKE",
+    "topic": "places",
+    "emoji": "🚲",
+    "urdu": "Cycle / Bike",
+    "clue": "A two-wheeled vehicle you ride by pedaling with your feet.",
+    "example": "Always wear a helmet when riding your bike.",
+    "tip": "Rhymes with like."
+  },
+  {
+    "word": "TRUCK",
+    "topic": "places",
+    "emoji": "🚚",
+    "urdu": "Truck",
+    "clue": "A big strong vehicle that carries heavy boxes and food.",
+    "example": "The delivery truck brought fresh fruit to the market.",
+    "tip": "Starts with tr."
+  },
+  {
+    "word": "TAXI",
+    "topic": "places",
+    "emoji": "🚕",
+    "urdu": "Taxi",
+    "clue": "A car with a driver you pay to take you somewhere.",
+    "example": "We took a yellow taxi to the train station.",
+    "tip": "Four letters: t-a-x-i."
+  },
+  {
+    "word": "VAN",
+    "topic": "places",
+    "emoji": "🚐",
+    "urdu": "Van",
+    "clue": "A roomy boxy vehicle used by families or schools.",
+    "example": "Our school van picks up six children on our street.",
+    "tip": "Rhymes with fan."
+  },
+  {
+    "word": "WHEEL",
+    "topic": "places",
+    "emoji": "🛞",
+    "urdu": "Pahiya",
+    "clue": "A round part that turns to help bikes and cars roll.",
+    "example": "Pump air into the flat front wheel of your bike.",
+    "tip": "Has double e."
+  },
+  {
+    "word": "TICKET",
+    "topic": "places",
+    "emoji": "🎫",
+    "urdu": "Ticket",
+    "clue": "A small paper pass that lets you ride a train or enter a zoo.",
+    "example": "Hand your ticket to the friendly gate keeper.",
+    "tip": "Tick + et."
+  },
+  {
+    "word": "COMPASS",
+    "topic": "places",
+    "emoji": "🧭",
+    "urdu": "Qutub-numa / Compass",
+    "clue": "A small needle tool that always points north for travelers.",
+    "example": "Hikers check a compass so they never lose their way.",
+    "tip": "Has double s."
+  },
+  {
+    "word": "NORTH",
+    "topic": "places",
+    "emoji": "⬆️",
+    "urdu": "Shimal / North",
+    "clue": "The direction straight up on most maps, toward the North Pole.",
+    "example": "Birds flew north when spring weather arrived.",
+    "tip": "Ends with th."
+  },
+  {
+    "word": "SOUTH",
+    "topic": "places",
+    "emoji": "⬇️",
+    "urdu": "Junoob / South",
+    "clue": "The direction opposite north, straight down on most maps.",
+    "example": "Geese fly south before winter snow begins.",
+    "tip": "Rhymes with mouth."
+  },
+  {
+    "word": "EAST",
+    "topic": "places",
+    "emoji": "➡️",
+    "urdu": "Mashriq / East",
+    "clue": "The direction where the bright morning sun rises.",
+    "example": "Look toward the east to watch the sunrise.",
+    "tip": "Starts with ea."
+  },
+  {
+    "word": "WEST",
+    "topic": "places",
+    "emoji": "⬅️",
+    "urdu": "Maghrib / West",
+    "clue": "The direction where the golden sun sets each evening.",
+    "example": "Orange clouds glowed in the west at sunset.",
+    "tip": "Rhymes with best."
+  }
+]
