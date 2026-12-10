@@ -1,9 +1,16 @@
-import React, { useEffect, useState } from 'react';
+import React, { Suspense, lazy, useEffect, useState } from 'react';
 import { BookOpen, Code2, Gamepad2, Sparkles } from 'lucide-react';
-import { GameStage } from './components/GameStage.tsx';
-import { PythonCodeView } from './components/PythonCodeView.tsx';
-import { WordBook } from './components/WordBook.tsx';
 import type { ActiveView, GameMode, PlayerProgress, TopicCardMeta, TopicId } from './types.ts';
+
+const GameStage = lazy(() =>
+  import('./components/GameStage.tsx').then((m) => ({ default: m.GameStage })),
+);
+const PythonCodeView = lazy(() =>
+  import('./components/PythonCodeView.tsx').then((m) => ({ default: m.PythonCodeView })),
+);
+const WordBook = lazy(() =>
+  import('./components/WordBook.tsx').then((m) => ({ default: m.WordBook })),
+);
 
 const STORAGE_KEY = 'sunnywords_progress_v1';
 
@@ -347,24 +354,56 @@ export default function App() {
         )}
 
         {view === 'play' && (
-          <GameStage
-            topic={selectedTopic}
-            mode={selectedMode}
-            muted={muted}
-            onToggleMute={() => setMuted((prev) => !prev)}
-            onExit={() => setView('home')}
-            onRoundComplete={handleRoundComplete}
-          />
+          <Suspense
+            fallback={
+              <section className="mx-auto max-w-4xl px-6 py-12">
+                <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center text-slate-600">
+                  Loading game stage...
+                </div>
+              </section>
+            }
+          >
+            <GameStage
+              topic={selectedTopic}
+              mode={selectedMode}
+              muted={muted}
+              onToggleMute={() => setMuted((prev) => !prev)}
+              onExit={() => setView('home')}
+              onRoundComplete={handleRoundComplete}
+            />
+          </Suspense>
         )}
 
         {view === 'wordbook' && (
-          <WordBook
-            masteredWords={progress.masteredWords}
-            onStartTopic={(topic) => startRound(topic, selectedMode)}
-          />
+          <Suspense
+            fallback={
+              <section className="mx-auto max-w-6xl px-6 py-12">
+                <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center text-slate-600">
+                  Loading word book...
+                </div>
+              </section>
+            }
+          >
+            <WordBook
+              masteredWords={progress.masteredWords}
+              onStartTopic={(topic) => startRound(topic, selectedMode)}
+            />
+          </Suspense>
         )}
 
-        {view === 'python' && <PythonCodeView />}
+        {view === 'python' && (
+          <Suspense
+            fallback={
+              <section className="mx-auto max-w-6xl px-6 py-12">
+                <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center text-slate-600">
+                  Loading Python source...
+                </div>
+              </section>
+            }
+          >
+            <PythonCodeView />
+          </Suspense>
+        )}
       </main>
 
       <footer className="border-t border-slate-200 bg-white">
