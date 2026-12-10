@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Volume2 } from 'lucide-react';
 import type { TopicId, WordEntry } from '../types.ts';
+import { fetchWords } from '../utils/gameEngine.ts';
 import { speakEnglish } from '../utils/sound.ts';
 
 interface WordBookProps {
@@ -28,11 +29,9 @@ export const WordBook: React.FC<WordBookProps> = ({ masteredWords, onStartTopic 
       setLoading(true);
       setError(null);
       try {
-        const res = await fetch(`/api/words?topic=${encodeURIComponent(selectedTopic)}`);
-        if (!res.ok) throw new Error('Could not load word book.');
-        const data = (await res.json()) as { words?: WordEntry[] };
+        const loaded = await fetchWords(selectedTopic);
         if (!active) return;
-        setWords(data.words ?? []);
+        setWords(loaded);
       } catch (err) {
         if (!active) return;
         setError(err instanceof Error ? err.message : 'Unable to load words.');

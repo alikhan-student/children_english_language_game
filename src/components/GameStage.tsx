@@ -9,6 +9,7 @@ import {
   VolumeX,
 } from 'lucide-react';
 import type { CheckAnswerResult, GameMode, GameQuestion, TopicId } from '../types.ts';
+import { fetchRound, submitAnswer } from '../utils/gameEngine.ts';
 import { playChime, speakEnglish } from '../utils/sound.ts';
 
 interface GameStageProps {
@@ -79,18 +80,12 @@ export const GameStage: React.FC<GameStageProps> = ({
       setRoundDone(false);
 
       try {
-        const res = await fetch(
-          `/api/round?topic=${encodeURIComponent(topic)}&mode=${encodeURIComponent(mode)}&count=6`,
-        );
-        if (!res.ok) {
-          throw new Error('Could not start a new round.');
-        }
-        const data = (await res.json()) as { questions?: GameQuestion[]; error?: string };
+        const loaded = await fetchRound(topic, mode, 6);
         if (!active) return;
-        if (data.error || !data.questions || data.questions.length === 0) {
-          throw new Error(data.error || 'No questions returned.');
+        if (!loaded || loaded.length === 0) {
+          throw new Error('No questions returned.');
         }
-        setQuestions(data.questions);
+        setQuestions(loaded);
       } catch (err) {
         if (!active) return;
         setError(err instanceof Error ? err.message : 'Something went wrong.');
@@ -112,17 +107,12 @@ export const GameStage: React.FC<GameStageProps> = ({
     setSubmitting(true);
 
     try {
-      const res = await fetch('/api/check', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          mode: currentQuestion.mode,
-          word: currentQuestion.word,
-          guess,
-          hidden_index: currentQuestion.hidden_index ?? null,
-        }),
-      });
-      const result = (await res.json()) as CheckAnswerResult;
+      const result = await submitAnswer(
+        currentQuestion.mode,
+        currentQuestion.word,
+        guess,
+        currentQuestion.hidden_index ?? null,
+      );
       setFeedback(result);
 
       if (result.correct) {

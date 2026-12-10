@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from 'react';
 import { Check, Copy, Download, Play } from 'lucide-react';
+import { fetchPythonSource, fetchRound, getBundledPythonSource } from '../utils/gameEngine.ts';
 
 export const PythonCodeView: React.FC = () => {
-  const [source, setSource] = useState<string>('');
+  const [source, setSource] = useState<string>(() => getBundledPythonSource());
   const [loading, setLoading] = useState(true);
   const [copied, setCopied] = useState(false);
   const [sampleOutput, setSampleOutput] = useState<string>('');
@@ -10,15 +11,10 @@ export const PythonCodeView: React.FC = () => {
 
   useEffect(() => {
     let active = true;
-    fetch('/api/python-source')
-      .then((res) => res.json())
-      .then((data: { source?: string }) => {
+    fetchPythonSource()
+      .then((text) => {
         if (!active) return;
-        setSource(data.source ?? '');
-      })
-      .catch(() => {
-        if (!active) return;
-        setSource('# Could not load english_game.py');
+        setSource(text);
       })
       .finally(() => {
         if (active) setLoading(false);
@@ -40,14 +36,26 @@ export const PythonCodeView: React.FC = () => {
     }
   };
 
+  const handleDownload = () => {
+    const content = source || getBundledPythonSource();
+    const blob = new Blob([content], { type: 'text/x-python;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'english_game.py';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    URL.revokeObjectURL(url);
+  };
+
   const handleRunSample = async () => {
     setRunningSample(true);
     try {
-      const res = await fetch('/api/round?topic=animals&mode=mix&count=2');
-      const data = await res.json();
-      setSampleOutput(JSON.stringify(data, null, 2));
+      const questions = await fetchRound('animals', 'mix', 2);
+      setSampleOutput(JSON.stringify({ questions }, null, 2));
     } catch {
-      setSampleOutput('Could not execute python3 english_game.py.');
+      setSampleOutput('Could not run sample round.');
     } finally {
       setRunningSample(false);
     }
@@ -78,14 +86,14 @@ export const PythonCodeView: React.FC = () => {
             <span>{copied ? 'Copied' : 'Copy Code'}</span>
           </button>
 
-          <a
-            href="/api/download-python"
-            download="english_game.py"
+          <button
+            type="button"
+            onClick={handleDownload}
             className="inline-flex items-center gap-2 rounded-xl bg-sky-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-sky-700 whitespace-nowrap shrink-0"
           >
             <Download className="h-4 w-4" />
             <span>Download .py File</span>
-          </a>
+          </button>
         </div>
       </div>
 

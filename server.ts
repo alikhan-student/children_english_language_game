@@ -50,7 +50,7 @@ function runPython(args: string[], stdinPayload?: string): Promise<string> {
 
 async function startServer() {
   const app = express();
-  const PORT = 3000;
+  const PORT = Number(process.env.PORT) || 3000;
 
   app.use(express.json());
 
@@ -135,7 +135,7 @@ async function startServer() {
       res.setHeader('Content-Type', 'text/x-python; charset=utf-8');
       res.setHeader('Content-Disposition', 'attachment; filename="english_game.py"');
       res.send(source);
-    } catch (error) {
+    } catch {
       res.status(500).send('Could not read english_game.py');
     }
   });
@@ -143,7 +143,7 @@ async function startServer() {
   if (process.env.NODE_ENV !== 'production') {
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
-      server: { middlewareMode: true },
+      server: { middlewareMode: true, allowedHosts: true },
       appType: 'spa',
     });
     app.use(vite.middlewares);
