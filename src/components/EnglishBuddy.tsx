@@ -82,12 +82,16 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
   }, [stopAllAudio]);
 
   useEffect(() => {
-    if (initialQuestion && initialQuestion !== lastAutoAskedRef.current) {
+    if (!initialQuestion) {
+      lastAutoAskedRef.current = null;
+      return;
+    }
+    if (initialQuestion !== lastAutoAskedRef.current) {
       lastAutoAskedRef.current = initialQuestion;
       void sendQuestion(initialQuestion);
       onConsumeInitialQuestion?.();
     }
-  });
+  }, [initialQuestion]);
 
   const playMessageAudio = async (msg: BuddyMessage) => {
     if (playingMessageId === msg.id) {
@@ -209,7 +213,7 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
       const contentType = res.headers.get('content-type') || '';
       if (!contentType.includes('application/json')) {
         throw new Error(
-          'English Buddy requires the app server to be running. Please start the full-stack server.',
+          'English Buddy AI endpoint did not respond with JSON. Make sure the /api/buddy/chat route and GEMINI_API_KEY are configured.',
         );
       }
 
