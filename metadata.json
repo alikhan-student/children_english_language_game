@@ -1,0 +1,6 @@
+{
+  "name": "SunnyWords",
+  "description": "A joyful, child-friendly English learning game powered by simple Python.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
