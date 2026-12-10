@@ -75,10 +75,16 @@ function getGeminiErrorStatus(err: unknown): { status: number; message: string }
       message: 'English Buddy is taking a short breather due to rate limits. Please try again in a moment.',
     };
   }
+  if (msg.includes('UNAVAILABLE') || msg.includes('503')) {
+    return {
+      status: 503,
+      message: 'English Buddy is a little busy right now. Please try again in a moment.',
+    };
+  }
   return { status: 502, message: msg };
 }
 
-async function withRetry<T>(operation: () => Promise<T>, maxAttempts = 2): Promise<T> {
+async function withRetry<T>(operation: () => Promise<T>, maxAttempts = 3): Promise<T> {
   let lastError: unknown;
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     try {
@@ -95,7 +101,7 @@ async function withRetry<T>(operation: () => Promise<T>, maxAttempts = 2): Promi
       if (!isTransient || attempt === maxAttempts) {
         throw err;
       }
-      await new Promise((resolve) => setTimeout(resolve, 400 * attempt));
+      await new Promise((resolve) => setTimeout(resolve, 450 * attempt));
     }
   }
   throw lastError;
