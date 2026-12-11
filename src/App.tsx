@@ -1,4 +1,4 @@
-import React, { Suspense, lazy, useEffect, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   Apple,
   BookOpen,
@@ -13,6 +13,10 @@ import {
   Sun,
   Users,
 } from 'lucide-react';
+import { EnglishBuddy } from './components/EnglishBuddy.tsx';
+import { GameStage } from './components/GameStage.tsx';
+import { PythonCodeView } from './components/PythonCodeView.tsx';
+import { WordBook } from './components/WordBook.tsx';
 import type {
   ActiveView,
   GameMode,
@@ -21,19 +25,6 @@ import type {
   TopicCardMeta,
   TopicId,
 } from './types.ts';
-
-const GameStage = lazy(() =>
-  import('./components/GameStage.tsx').then((m) => ({ default: m.GameStage })),
-);
-const EnglishBuddy = lazy(() =>
-  import('./components/EnglishBuddy.tsx').then((m) => ({ default: m.EnglishBuddy })),
-);
-const PythonCodeView = lazy(() =>
-  import('./components/PythonCodeView.tsx').then((m) => ({ default: m.PythonCodeView })),
-);
-const WordBook = lazy(() =>
-  import('./components/WordBook.tsx').then((m) => ({ default: m.WordBook })),
-);
 
 const STORAGE_KEY = 'sunnywords_progress_v1';
 
@@ -531,75 +522,33 @@ export default function App() {
         )}
 
         {view === 'play' && (
-          <Suspense
-            fallback={
-              <section className="mx-auto max-w-4xl px-6 py-12">
-                <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center text-slate-600">
-                  Loading game stage...
-                </div>
-              </section>
-            }
-          >
-            <GameStage
-              topic={selectedTopic}
-              mode={selectedMode}
-              roundCount={roundCount}
-              muted={muted}
-              onToggleMute={() => setMuted((prev) => !prev)}
-              onExit={() => setView('home')}
-              onRoundComplete={handleRoundComplete}
-            />
-          </Suspense>
+          <GameStage
+            topic={selectedTopic}
+            mode={selectedMode}
+            roundCount={roundCount}
+            muted={muted}
+            onToggleMute={() => setMuted((prev) => !prev)}
+            onExit={() => setView('home')}
+            onRoundComplete={handleRoundComplete}
+          />
         )}
 
         {view === 'buddy' && (
-          <Suspense
-            fallback={
-              <section className="mx-auto max-w-6xl px-6 py-12">
-                <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center text-slate-600">
-                  Loading English Buddy...
-                </div>
-              </section>
-            }
-          >
-            <EnglishBuddy
-              initialQuestion={buddyQuestion}
-              onConsumeInitialQuestion={() => setBuddyQuestion(null)}
-            />
-          </Suspense>
+          <EnglishBuddy
+            initialQuestion={buddyQuestion}
+            onConsumeInitialQuestion={() => setBuddyQuestion(null)}
+          />
         )}
 
         {view === 'wordbook' && (
-          <Suspense
-            fallback={
-              <section className="mx-auto max-w-6xl px-6 py-12">
-                <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center text-slate-600">
-                  Loading vocabulary hub...
-                </div>
-              </section>
-            }
-          >
-            <WordBook
-              masteredWords={progress.masteredWords}
-              onStartTopic={(topic) => startRound(topic, selectedMode)}
-              onAskBuddy={handleAskBuddyWord}
-            />
-          </Suspense>
+          <WordBook
+            masteredWords={progress.masteredWords}
+            onStartTopic={(topic) => startRound(topic, selectedMode)}
+            onAskBuddy={handleAskBuddyWord}
+          />
         )}
 
-        {view === 'python' && (
-          <Suspense
-            fallback={
-              <section className="mx-auto max-w-6xl px-6 py-12">
-                <div className="rounded-2xl border border-slate-200 bg-white p-10 text-center text-slate-600">
-                  Loading Python source...
-                </div>
-              </section>
-            }
-          >
-            <PythonCodeView />
-          </Suspense>
-        )}
+        {view === 'python' && <PythonCodeView />}
       </main>
 
       <footer className="border-t border-slate-200 bg-white">

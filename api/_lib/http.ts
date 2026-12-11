@@ -25,17 +25,17 @@ export async function parseJsonBody(req: ServerlessRequest): Promise<unknown> {
   }
 
   return await new Promise((resolve) => {
-    let raw = '';
-    req.on('data', (chunk: Buffer) => {
-      raw += chunk.toString('utf8');
+    const chunks: Buffer[] = [];
+    req.on('data', (chunk: Buffer | Uint8Array | string) => {
+      chunks.push(typeof chunk === 'string' ? Buffer.from(chunk, 'utf8') : Buffer.from(chunk));
     });
     req.on('end', () => {
-      if (!raw) {
+      if (chunks.length === 0) {
         resolve({});
         return;
       }
       try {
-        resolve(JSON.parse(raw));
+        resolve(JSON.parse(Buffer.concat(chunks).toString('utf8')));
       } catch {
         resolve({});
       }

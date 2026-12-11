@@ -59,16 +59,29 @@ export function speakEnglish(text: string, muted: boolean, onDone?: () => void) 
     return;
   }
 
+  let finished = false;
+  let fallbackTimer: number | undefined;
+  const finish = () => {
+    if (finished) return;
+    finished = true;
+    if (fallbackTimer !== undefined) {
+      window.clearTimeout(fallbackTimer);
+    }
+    onDone?.();
+  };
+
   try {
     window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(text.toLowerCase());
     utterance.lang = 'en-US';
     utterance.rate = 0.88;
     utterance.pitch = 1.05;
-    utterance.onend = () => onDone?.();
-    utterance.onerror = () => onDone?.();
+    utterance.onend = finish;
+    utterance.onerror = finish;
+    const estimatedMs = Math.min(20000, Math.max(2500, text.length * 95));
+    fallbackTimer = window.setTimeout(finish, estimatedMs);
     window.speechSynthesis.speak(utterance);
   } catch {
-    onDone?.();
+    finish();
   }
 }

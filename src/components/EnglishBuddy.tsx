@@ -51,6 +51,16 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
   const mediaChunksRef = useRef<Blob[]>([]);
   const streamRef = useRef<MediaStream | null>(null);
   const messagesEndRef = useRef<HTMLDivElement | null>(null);
+  const messagesRef = useRef<BuddyMessage[]>(messages);
+  const sendingRef = useRef<boolean>(sending);
+
+  useEffect(() => {
+    messagesRef.current = messages;
+  }, [messages]);
+
+  useEffect(() => {
+    sendingRef.current = sending;
+  }, [sending]);
 
   const stopAllAudio = useCallback(() => {
     audioRequestSeqRef.current += 1;
@@ -81,6 +91,169 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
     };
   }, [stopAllAudio]);
 
+  const playMessageAudio = useCallback(
+    async (msg: BuddyMessage) => {
+      if (playingMessageId === msg.id) {
+        stopAllAudio();
+        return;
+      }
+
+      stopAllAudio();
+      const requestSeq = audioRequestSeqRef.current;
+
+      if (msg.audioBase64) {
+        const audio = new Audio(`data:audio/wav;base64,${msg.audioBase64}`);
+        audioRef.current = audio;
+        setPlayingMessageId(msg.id);
+        audio.onended = () => {
+          setPlayingMessageId(null);
+          audioRef.current = null;
+        };
+        audio.onerror = () => {
+          setPlayingMessageId(null);
+          audioRef.current = null;
+        };
+        await audio.play().catch(() => {
+          if (audioRequestSeqRef.current === requestSeq) {
+            speakEnglish(msg.text, false, () => setPlayingMessageId(null));
+          }
+        });
+        return;
+      }
+
+      setLoadingAudioId(msg.id);
+      try {
+        const res = await fetch('/api/buddy/tts', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ text: msg.text }),
+        });
+
+        if (audioRequestSeqRef.current !== requestSeq) {
+          return;
+        }
+
+        const contentType = res.headers.get('content-type') || '';
+        if (!res.ok || !contentType.includes('application/json')) {
+          throw new Error('TTS unavailable');
+        }
+
+        const data = (await res.json()) as { audioBase64?: string };
+        if (audioRequestSeqRef.current !== requestSeq) {
+          return;
+        }
+
+        if (!data.audioBase64) {
+          throw new Error('Empty audio');
+        }
+
+        const audioBase64 = data.audioBase64;
+        setMessages((prev) =>
+          prev.map((m) => (m.id === msg.id ? { ...m, audioBase64 } : m)),
+        );
+
+        const audio = new Audio(`data:audio/wav;base64,${audioBase64}`);
+        audioRef.current = audio;
+        setPlayingMessageId(msg.id);
+        audio.onended = () => {
+          setPlayingMessageId(null);
+          audioRef.current = null;
+        };
+        audio.onerror = () => {
+          setPlayingMessageId(null);
+          audioRef.current = null;
+        };
+        await audio.play();
+      } catch {
+        if (audioRequestSeqRef.current === requestSeq) {
+          setPlayingMessageId(msg.id);
+          speakEnglish(msg.text, false, () => setPlayingMessageId(null));
+        }
+      } finally {
+        if (audioRequestSeqRef.current === requestSeq) {
+          setLoadingAudioId(null);
+        }
+      }
+    },
+    [playingMessageId, stopAllAudio],
+  );
+
+  const sendQuestion = useCallback(
+    async (rawText: string) => {
+      const trimmed = rawText.trim();
+      if (!trimmed || sendingRef.current) return;
+
+      setError(null);
+      stopAllAudio();
+
+      const userMsg: BuddyMessage = {
+        id: `user-${Date.now()}`,
+        role: 'user',
+        text: trimmed,
+      };
+
+      const nextMessages = [...messagesRef.current, userMsg];
+      messagesRef.current = nextMessages;
+      setMessages(nextMessages);
+      setInput('');
+      sendingRef.current = true;
+      setSending(true);
+
+      try {
+        const historyPayload = nextMessages
+          .filter((m) => m.id !== INITIAL_GREETING.id)
+          .slice(0, -1)
+          .map((m) => ({ role: m.role, text: m.text }));
+
+        const res = await fetch('/api/buddy/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            message: trimmed,
+            history: historyPayload,
+          }),
+        });
+
+        const contentType = res.headers.get('content-type') || '';
+        if (!contentType.includes('application/json')) {
+          throw new Error(
+            'English Buddy AI endpoint did not respond with JSON. Make sure the /api/buddy/chat route and GEMINI_API_KEY are configured.',
+          );
+        }
+
+        const data = (await res.json()) as { reply?: string; error?: string };
+        if (!res.ok || !data.reply) {
+          throw new Error(data.error || 'English Buddy could not answer right now.');
+        }
+
+        const buddyMsg: BuddyMessage = {
+          id: `buddy-${Date.now()}`,
+          role: 'model',
+          text: data.reply,
+        };
+
+        setMessages((prev) => {
+          const updated = [...prev, buddyMsg];
+          messagesRef.current = updated;
+          return updated;
+        });
+        if (autoSpeak) {
+          void playMessageAudio(buddyMsg);
+        }
+      } catch (err) {
+        setError(
+          err instanceof Error
+            ? err.message
+            : 'Could not reach English Buddy. Please try again.',
+        );
+      } finally {
+        sendingRef.current = false;
+        setSending(false);
+      }
+    },
+    [autoSpeak, playMessageAudio, stopAllAudio],
+  );
+
   useEffect(() => {
     if (!initialQuestion) {
       lastAutoAskedRef.current = null;
@@ -91,157 +264,7 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
       void sendQuestion(initialQuestion);
       onConsumeInitialQuestion?.();
     }
-  }, [initialQuestion]);
-
-  const playMessageAudio = async (msg: BuddyMessage) => {
-    if (playingMessageId === msg.id) {
-      stopAllAudio();
-      return;
-    }
-
-    stopAllAudio();
-    const requestSeq = audioRequestSeqRef.current;
-
-    if (msg.audioBase64) {
-      const audio = new Audio(`data:audio/wav;base64,${msg.audioBase64}`);
-      audioRef.current = audio;
-      setPlayingMessageId(msg.id);
-      audio.onended = () => {
-        setPlayingMessageId(null);
-        audioRef.current = null;
-      };
-      audio.onerror = () => {
-        setPlayingMessageId(null);
-        audioRef.current = null;
-      };
-      await audio.play().catch(() => {
-        if (audioRequestSeqRef.current === requestSeq) {
-          speakEnglish(msg.text, false, () => setPlayingMessageId(null));
-        }
-      });
-      return;
-    }
-
-    setLoadingAudioId(msg.id);
-    try {
-      const res = await fetch('/api/buddy/tts', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ text: msg.text }),
-      });
-
-      if (audioRequestSeqRef.current !== requestSeq) {
-        return;
-      }
-
-      const contentType = res.headers.get('content-type') || '';
-      if (!res.ok || !contentType.includes('application/json')) {
-        throw new Error('TTS unavailable');
-      }
-
-      const data = (await res.json()) as { audioBase64?: string };
-      if (audioRequestSeqRef.current !== requestSeq) {
-        return;
-      }
-
-      if (!data.audioBase64) {
-        throw new Error('Empty audio');
-      }
-
-      const audioBase64 = data.audioBase64;
-      setMessages((prev) =>
-        prev.map((m) => (m.id === msg.id ? { ...m, audioBase64 } : m)),
-      );
-
-      const audio = new Audio(`data:audio/wav;base64,${audioBase64}`);
-      audioRef.current = audio;
-      setPlayingMessageId(msg.id);
-      audio.onended = () => {
-        setPlayingMessageId(null);
-        audioRef.current = null;
-      };
-      audio.onerror = () => {
-        setPlayingMessageId(null);
-        audioRef.current = null;
-      };
-      await audio.play();
-    } catch {
-      if (audioRequestSeqRef.current === requestSeq) {
-        setPlayingMessageId(msg.id);
-        speakEnglish(msg.text, false, () => setPlayingMessageId(null));
-      }
-    } finally {
-      if (audioRequestSeqRef.current === requestSeq) {
-        setLoadingAudioId(null);
-      }
-    }
-  };
-
-  const sendQuestion = async (rawText: string) => {
-    const trimmed = rawText.trim();
-    if (!trimmed || sending) return;
-
-    setError(null);
-    stopAllAudio();
-
-    const userMsg: BuddyMessage = {
-      id: `user-${Date.now()}`,
-      role: 'user',
-      text: trimmed,
-    };
-
-    const nextMessages = [...messages, userMsg];
-    setMessages(nextMessages);
-    setInput('');
-    setSending(true);
-
-    try {
-      const historyPayload = nextMessages
-        .filter((m) => m.id !== INITIAL_GREETING.id)
-        .slice(0, -1)
-        .map((m) => ({ role: m.role, text: m.text }));
-
-      const res = await fetch('/api/buddy/chat', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          message: trimmed,
-          history: historyPayload,
-        }),
-      });
-
-      const contentType = res.headers.get('content-type') || '';
-      if (!contentType.includes('application/json')) {
-        throw new Error(
-          'English Buddy AI endpoint did not respond with JSON. Make sure the /api/buddy/chat route and GEMINI_API_KEY are configured.',
-        );
-      }
-
-      const data = (await res.json()) as { reply?: string; error?: string };
-      if (!res.ok || !data.reply) {
-        throw new Error(data.error || 'English Buddy could not answer right now.');
-      }
-
-      const buddyMsg: BuddyMessage = {
-        id: `buddy-${Date.now()}`,
-        role: 'model',
-        text: data.reply,
-      };
-
-      setMessages((prev) => [...prev, buddyMsg]);
-      if (autoSpeak) {
-        void playMessageAudio(buddyMsg);
-      }
-    } catch (err) {
-      setError(
-        err instanceof Error
-          ? err.message
-          : 'Could not reach English Buddy. Please try again.',
-      );
-    } finally {
-      setSending(false);
-    }
-  };
+  }, [initialQuestion, onConsumeInitialQuestion, sendQuestion]);
 
   const handleToggleRecording = async () => {
     if (recording) {
@@ -253,7 +276,11 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
     setError(null);
     stopAllAudio();
 
-    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+    if (
+      !navigator.mediaDevices ||
+      !navigator.mediaDevices.getUserMedia ||
+      typeof MediaRecorder === 'undefined'
+    ) {
       setError('Voice recording is not supported in this browser. Please type your question.');
       return;
     }
@@ -261,15 +288,20 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
       streamRef.current = stream;
-      const preferredMime = MediaRecorder.isTypeSupported('audio/webm')
-        ? 'audio/webm'
-        : MediaRecorder.isTypeSupported('audio/mp4')
-          ? 'audio/mp4'
-          : '';
+      const preferredMime = MediaRecorder.isTypeSupported('audio/webm;codecs=opus')
+        ? 'audio/webm;codecs=opus'
+        : MediaRecorder.isTypeSupported('audio/webm')
+          ? 'audio/webm'
+          : MediaRecorder.isTypeSupported('audio/mp4')
+            ? 'audio/mp4'
+            : MediaRecorder.isTypeSupported('audio/ogg')
+              ? 'audio/ogg'
+              : '';
       const recorder = preferredMime
         ? new MediaRecorder(stream, { mimeType: preferredMime })
         : new MediaRecorder(stream);
-      const activeMime = recorder.mimeType || preferredMime || 'audio/webm';
+      const rawMime = recorder.mimeType || preferredMime || 'audio/webm';
+      const cleanMime = rawMime.split(';')[0].trim() || 'audio/webm';
       mediaChunksRef.current = [];
 
       recorder.ondataavailable = (event) => {
@@ -282,9 +314,9 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
         stream.getTracks().forEach((track) => track.stop());
         streamRef.current = null;
 
-        const blob = new Blob(mediaChunksRef.current, { type: activeMime });
-        if (blob.size < 400) {
-          setError('Recording was too short. Tap Speak and talk clearly.');
+        const blob = new Blob(mediaChunksRef.current, { type: cleanMime });
+        if (blob.size < 100) {
+          setError('Recording was too short. Tap Speak, talk clearly, then tap Stop Recording.');
           return;
         }
 
@@ -306,14 +338,14 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
               audioBase64: base64,
-              mimeType: activeMime,
+              mimeType: cleanMime,
             }),
           });
 
           const contentType = res.headers.get('content-type') || '';
           if (!contentType.includes('application/json')) {
             throw new Error(
-              'Voice transcription requires the app server to be running.',
+              'Voice transcription endpoint did not respond with JSON. Make sure the /api/buddy/transcribe route is deployed.',
             );
           }
 
@@ -335,10 +367,17 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
       };
 
       mediaRecorderRef.current = recorder;
-      recorder.start();
+      recorder.start(250);
       setRecording(true);
-    } catch {
-      setError('Microphone permission is needed to speak. You can also type your question below.');
+    } catch (err) {
+      const errorName = err instanceof DOMException ? err.name : '';
+      if (errorName === 'NotFoundError' || errorName === 'DevicesNotFoundError') {
+        setError('No microphone was found on this device. Please connect a mic or type your question.');
+      } else if (errorName === 'NotReadableError' || errorName === 'TrackStartError') {
+        setError('Your microphone is being used by another app. Close the other app and try again.');
+      } else {
+        setError('Microphone permission is blocked or not allowed. Allow microphone access in your browser and reload.');
+      }
     }
   };
 

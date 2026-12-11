@@ -93,7 +93,6 @@ async function withRetry<T>(operation: () => Promise<T>, maxAttempts = 3): Promi
       lastError = err;
       const msg = err instanceof Error ? err.message : '';
       const isTransient =
-        msg.includes('429') ||
         msg.includes('500') ||
         msg.includes('503') ||
         msg.includes('UNAVAILABLE') ||
@@ -297,7 +296,8 @@ export async function processBuddyTranscribe(
       unknown
     >;
     const audioBase64 = typeof payload.audioBase64 === 'string' ? payload.audioBase64 : '';
-    const mimeType = typeof payload.mimeType === 'string' ? payload.mimeType : 'audio/webm';
+    const rawMime = typeof payload.mimeType === 'string' ? payload.mimeType : 'audio/webm';
+    const mimeType = rawMime.split(';')[0].trim() || 'audio/webm';
 
     if (!audioBase64) {
       return { status: 400, body: { error: 'No audio recording was received.' } };
