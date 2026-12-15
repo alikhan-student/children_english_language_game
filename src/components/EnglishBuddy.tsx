@@ -30,6 +30,20 @@ interface EnglishBuddyProps {
   onConsumeInitialQuestion?: () => void;
 }
 
+async function fetchWithTimeout(
+  url: string,
+  init: RequestInit,
+  timeoutMs: number,
+): Promise<Response> {
+  const controller = new AbortController();
+  const timer = window.setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    return await fetch(url, { ...init, signal: controller.signal });
+  } finally {
+    window.clearTimeout(timer);
+  }
+}
+
 export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
   initialQuestion,
   onConsumeInitialQuestion,
@@ -53,6 +67,7 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
   const messagesEndRef = useRef<HTMLDivElement | null>(null);
   const messagesRef = useRef<BuddyMessage[]>(messages);
   const sendingRef = useRef<boolean>(sending);
+  const playingMessageIdRef = useRef<string | null>(playingMessageId);
 
   useEffect(() => {
     messagesRef.current = messages;
@@ -61,6 +76,10 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
   useEffect(() => {
     sendingRef.current = sending;
   }, [sending]);
+
+  useEffect(() => {
+    playingMessageIdRef.current = playingMessageId;
+  }, [playingMessageId]);
 
   const stopAllAudio = useCallback(() => {
     audioRequestSeqRef.current += 1;
@@ -93,7 +112,7 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
 
   const playMessageAudio = useCallback(
     async (msg: BuddyMessage) => {
-      if (playingMessageId === msg.id) {
+      if (playingMessageIdRef.current === msg.id) {
         stopAllAudio();
         return;
       }
@@ -123,11 +142,15 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
 
       setLoadingAudioId(msg.id);
       try {
-        const res = await fetch('/api/buddy/tts', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ text: msg.text }),
-        });
+        const res = await fetchWithTimeout(
+          '/api/buddy/tts',
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ text: msg.text }),
+          },
+          14000,
+        );
 
         if (audioRequestSeqRef.current !== requestSeq) {
           return;
@@ -175,7 +198,7 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
         }
       }
     },
-    [playingMessageId, stopAllAudio],
+    [stopAllAudio],
   );
 
   const sendQuestion = useCallback(
@@ -205,14 +228,18 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
           .slice(0, -1)
           .map((m) => ({ role: m.role, text: m.text }));
 
-        const res = await fetch('/api/buddy/chat', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            message: trimmed,
-            history: historyPayload,
-          }),
-        });
+        const res = await fetchWithTimeout(
+          '/api/buddy/chat',
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              message: trimmed,
+              history: historyPayload,
+            }),
+          },
+          33000,
+        );
 
         const contentType = res.headers.get('content-type') || '';
         if (!contentType.includes('application/json')) {
@@ -241,11 +268,15 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
           void playMessageAudio(buddyMsg);
         }
       } catch (err) {
-        setError(
-          err instanceof Error
-            ? err.message
-            : 'Could not reach English Buddy. Please try again.',
-        );
+        if (err instanceof DOMException && (err.name === 'AbortError' || err.name === 'TimeoutError')) {
+          setError('English Buddy took a little too long to reply. Please tap Ask again!');
+        } else {
+          setError(
+            err instanceof Error
+              ? err.message
+              : 'Could not reach English Buddy. Please try again.',
+          );
+        }
       } finally {
         sendingRef.current = false;
         setSending(false);
@@ -333,14 +364,18 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
             reader.readAsDataURL(blob);
           });
 
-          const res = await fetch('/api/buddy/transcribe', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              audioBase64: base64,
-              mimeType: cleanMime,
-            }),
-          });
+          const res = await fetchWithTimeout(
+            '/api/buddy/transcribe',
+            {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                audioBase64: base64,
+                mimeType: cleanMime,
+              }),
+            },
+            25000,
+          );
 
           const contentType = res.headers.get('content-type') || '';
           if (!contentType.includes('application/json')) {
@@ -356,11 +391,15 @@ export const EnglishBuddy: React.FC<EnglishBuddyProps> = ({
 
           await sendQuestion(data.transcript);
         } catch (err) {
-          setError(
-            err instanceof Error
-              ? err.message
-              : 'Could not hear your voice clearly. Please try again.',
-          );
+          if (err instanceof DOMException && (err.name === 'AbortError' || err.name === 'TimeoutError')) {
+            setError('Listening took too long. Please try speaking again.');
+          } else {
+            setError(
+              err instanceof Error
+                ? err.message
+                : 'Could not hear your voice clearly. Please try again.',
+            );
+          }
         } finally {
           setTranscribing(false);
         }
